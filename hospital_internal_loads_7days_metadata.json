@@ -1,0 +1,114 @@
+{
+  "data_type": "synthetic scenario, not measured hospital internal gains",
+  "area_m2": 35000,
+  "area_note": "Reference scenario scale; amplitudes are whole-building assumptions, not inferred measurements",
+  "seed": 42,
+  "random_generator": "numpy RandomState(42), same draws as np.random.seed(42)",
+  "start_s": 16934400,
+  "stop_exclusive_s": 17539200,
+  "last_row_s": 17538300,
+  "step_s": 900,
+  "rows": 672,
+  "units": "W",
+  "calendar": "2016-07-15 Friday to 2016-07-21 Thursday, local standard time",
+  "weekend_days": [
+    1,
+    2
+  ],
+  "profiles": {
+    "outpatient": "180 kW nominal peak times half-sine sessions 08:00-11:30 and 14:00-17:00; weekend .45; clipped Gaussian multiplier [.8,1.25]",
+    "random_scope": "outpatient only; inpatient baseline remains exactly 140 kW",
+    "visiting": "20 kW half-sine 17:30-19:30 every day; amplitude selected as explicit extra assumption",
+    "lighting": "40 kW base, linear ramp 06:00-08:00, full 08:00-18:00, ramp down by22:00; weekday peak250 kW, weekend162.5 kW",
+    "equipment": "180 kW base plus270 kW increment; weekend increment108 kW; sessions with lunch25%; cyclic30min100% /30min60% assumed aggregate duty"
+  },
+  "split": {
+    "occupant_conv": 0.4,
+    "light_conv": 0.5,
+    "equip_conv": 0.7
+  },
+  "csv_sha256": "e1c5eae808bcf3ebba68c9c542f06f2c32d5b8c12cddead04a3aaa3fc5cc33a1",
+  "model_before_sha256": "773fd1e83a28951f8fce961d6a80fdad05b3a2dce6541f09aea850ba05939e25",
+  "model_after_sha256": "773fd1e83a28951f8fce961d6a80fdad05b3a2dce6541f09aea850ba05939e25",
+  "model_backup": null,
+  "summary": {
+    "Q_occ_W": {
+      "min_W": 140000.0,
+      "max_W": 359358.7802409103,
+      "week_energy_kWh": 28067.875448163202
+    },
+    "Q_light_W": {
+      "min_W": 40000.0,
+      "max_W": 250000.0,
+      "week_energy_kWh": 23555.0
+    },
+    "Q_equip_W": {
+      "min_W": 180000.0,
+      "max_W": 450000.0,
+      "week_energy_kWh": 40888.8
+    },
+    "Q_int_conv_W": {
+      "min_W": 202000.0,
+      "max_W": 574533.982870789,
+      "week_energy_kWh": 51626.810179265274
+    },
+    "Q_int_rad_W": {
+      "min_W": 158000.0,
+      "max_W": 461800.9743061834,
+      "week_energy_kWh": 40884.86526889792
+    },
+    "daily": [
+      {
+        "date": "2016-07-15",
+        "weekend": false,
+        "internal_energy_kWh": 13953.562555422193
+      },
+      {
+        "date": "2016-07-16",
+        "weekend": true,
+        "internal_energy_kWh": 11325.59688750936
+      },
+      {
+        "date": "2016-07-17",
+        "weekend": true,
+        "internal_energy_kWh": 11330.221671270878
+      },
+      {
+        "date": "2016-07-18",
+        "weekend": false,
+        "internal_energy_kWh": 13978.884612584248
+      },
+      {
+        "date": "2016-07-19",
+        "weekend": false,
+        "internal_energy_kWh": 13989.708738950432
+      },
+      {
+        "date": "2016-07-20",
+        "weekend": false,
+        "internal_energy_kWh": 13962.383850732023
+      },
+      {
+        "date": "2016-07-21",
+        "weekend": false,
+        "internal_energy_kWh": 13971.317131694064
+      }
+    ],
+    "total_range_W": [
+      360000.0,
+      1036334.9571769724
+    ]
+  },
+  "max_roundtrip_split_residual_W": 1.1641532182693481e-09,
+  "limits": [
+    "Sensible gains only; latent/internal moisture gains not modeled here",
+    "Solar vector is user-specified weighted DNI/DHI approximation, not actual facade geometry",
+    "CSV is not automatically read by Modelica: external FMI driver must write both new inputs each900s; standalone uses250/300kW defaults",
+    "Re-export FMU after successful MWORKS checking; existing FMU and Python driver are unchanged",
+    "Static source checks do not replace MWORKS compiler/runtime verification"
+  ],
+  "last_refactor": {
+    "model_backup": "F:\\MWORKSstudy\\Model3_ThreeChillersPumps_PID.mo.bak",
+    "model_before_sha256": "5c8a64affe06a25ba5aa1a7a36697f16bfb3e0613b20c3f90ae282b931c99a99"
+  }
+}

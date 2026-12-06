@@ -1,0 +1,43 @@
+Cooling load prediction model:
+
+>>>>>>>>>GRU<<<<<<<<<
+Learning rate-------------------0.001
+number of hidden layer---------128
+number of epochs---------------150
+seed(3407)
+
+>>>>>>>>>LSTM<<<<<<<<<
+Learning rate-------------------0.005
+number of hidden layer---------128
+number of epochs---------------200
+seed(3407)
+
+>>>>>>>>>XGBoost<<<<<<<<<
+Learning rate---------------------0.05
+max depth---------------------------4
+number of estimators------------200
+
+>>>>>>>>>AdaBoost<<<<<<<<<
+Learning rate-------------------0.001
+number of estimators------------10
+
+Chilled water return temperature model
+
+>>>>>>>>>GRU<<<<<<<<<
+Learning rate-------------------0.001
+number of hidden layer---------128
+number of epochs---------------200
+
+>>>>>>>>>LSTM<<<<<<<<<
+Learning rate-------------------0.001
+number of hidden layer---------64
+number of epochs---------------250
+
+>>>>>>>>>XGBoost<<<<<<<<<
+Learning rate---------------------0.05
+max depth---------------------------4
+number of estimators------------100
+
+>>>>>>>>>AdaBoost<<<<<<<<<
+Learning rate---------------------0.05
+number of estimators------------100

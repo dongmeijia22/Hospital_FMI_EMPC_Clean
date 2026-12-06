@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "epw": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016.epw",
+  "mos": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016.mos",
+  "validation": {
+    "epw_rows": 8784,
+    "mos_rows": 8784,
+    "mos_columns": 30,
+    "first_s": 0,
+    "last_s": 31618800,
+    "hourly_interval_end_s": 31622400,
+    "feb29_records": 24,
+    "wet_bulb_range_C": [
+      -9.186345502893204,
+      29.956565827747937
+    ],
+    "epw_sha256": "ad291c8e522f20eff87ed314b65b930c2ddb0669125a98b4f4cdeb2760ffff1a",
+    "mos_sha256": "1e2c12bf8061637afc6a3129232db5740e17d62c5ca1988f39b0e8e55bb6612f"
+  },
+  "model": {
+    "changed": false,
+    "model_sha256": "5c8a64affe06a25ba5aa1a7a36697f16bfb3e0613b20c3f90ae282b931c99a99",
+    "start": 16934400,
+    "stop": 17539200
+  },
+  "limits": [
+    "ERA5 fallback is a historical reanalysis grid, not hourly station observations",
+    "Wet bulb is derived; standard EPW column 8 is dewpoint, not wet bulb",
+    "Full MWORKS compile/run and FMU re-export are not performed by this script",
+    "ReaderTMY3 solar geometry uses its library calendar approximation; leap-year file time is preserved",
+    "ReaderTMY3 pAtmSou defaults to constant pressure; current requested three-field model patch leaves it unchanged",
+    "Only weather path and experiment bounds changed; fixed room solRad and Python clock remain as before"
+  ],
+  "last_model_modification": {
+    "changed": true,
+    "backup": "F:\\MWORKSstudy\\Model3_ThreeChillersPumps_PID.mo.20261115_222440.bak",
+    "before_sha256": "537a9d0b2bb24d7ceb990b26594e228cbf3fa6d61f61d37e45e539097fab937e",
+    "after_sha256": "5c8a64affe06a25ba5aa1a7a36697f16bfb3e0613b20c3f90ae282b931c99a99",
+    "start": 16934400,
+    "stop": 17539200,
+    "only_changes": "weaDat.filNam and experiment StartTime/StopTime"
+  }
+}

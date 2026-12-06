@@ -1,0 +1,214 @@
+2026-11-16 13:00:24,621 INFO PHASE1 static algorithm audit completed
+2026-11-16 13:00:25,031 WARNING Stale FMU: missing['u_Q_int_conv', 'u_Q_int_rad'] clockFalse
+2026-11-16 13:00:25,148 INFO Using existing validated fresh export
+2026-11-16 13:00:47,406 INFO Loaded trained PICNN/FICNN; runtime overlay now active
+2026-11-16 13:00:47,547 INFO PyFMI unavailable (No module named 'pyfmi'); selecting FMPy
+2026-11-16 13:00:49,230 WARNING Solver fallback step0: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.
+2026-11-16 13:00:49,946 INFO enumerate 1/2 T=25.758C SOC=0.3000 P=275.2kW solver=0.39s mode=safety_fallback
+2026-11-16 13:00:50,147 WARNING Solver fallback step1: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.
+2026-11-16 13:00:50,164 INFO enumerate 2/2 T=25.927C SOC=0.3000 P=261.6kW solver=0.20s mode=safety_fallback
+2026-11-16 13:00:52,133 WARNING Chart library unavailable; fallback interactive canvas: b'ne:1 char:124\r\n+ ... eoutSec 25; [Console]::Out.Write([Convert]::ToBase64String($r.RawCont ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException\r\n    + FullyQualifiedErrorId : InvokeMethodOnNull\r\n \r\n'
+2026-11-16 13:00:52,135 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 13:30:18,642 INFO PHASE1 static algorithm audit completed
+2026-11-16 13:30:30,466 INFO Loaded trained PICNN/FICNN; runtime overlay now active
+2026-11-16 13:30:30,498 INFO Preserved prior attempt atF:\MWORKSstudy\experiment_20261116\attempt_20261116_133030_468032_enumerate
+2026-11-16 13:30:30,674 INFO PyFMI unavailable (No module named 'pyfmi'); selecting FMPy
+2026-11-16 13:30:42,502 ERROR Scenarioenumerate stopped: Traceback (most recent call last):
+  File "F:\MWORKSstudy\run_cosim_audit_and_report.py", line 374, in simulate
+    if not math.isclose(float(v),received['received__'+name],abs_tol=1e-7):raise RuntimeError('Input readback mismatch '+name)
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Input readback mismatch u_chi_on[1]
+
+2026-11-16 13:30:42,541 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 13:33:39,312 INFO PHASE1 static algorithm audit completed
+2026-11-16 13:33:49,497 INFO Loaded trained PICNN/FICNN; runtime overlay now active
+2026-11-16 13:33:49,652 INFO PyFMI unavailable (No module named 'pyfmi'); selecting FMPy
+2026-11-16 13:33:58,988 INFO enumerate 1/4 T=25.758C SOC=0.3005 P=132.8kW solver=7.67s mode=ICNN_DFS_PGD
+2026-11-16 13:34:09,382 INFO enumerate 4/4 T=26.032C SOC=0.3061 P=135.2kW solver=2.69s mode=ICNN_DFS_PGD
+2026-11-16 13:34:09,425 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 13:35:26,220 INFO PHASE1 static algorithm audit completed
+2026-11-16 13:35:35,662 INFO Loaded trained PICNN/FICNN; runtime overlay now active
+2026-11-16 13:35:35,664 INFO Preserved prior attempt atF:\MWORKSstudy\experiment_20261116\attempt_20261116_133535_663857_enumerate
+2026-11-16 13:35:35,820 INFO PyFMI unavailable (No module named 'pyfmi'); selecting FMPy
+2026-11-16 13:35:45,331 INFO enumerate 1/672 T=25.758C SOC=0.3005 P=132.8kW solver=7.71s mode=ICNN_DFS_PGD
+2026-11-16 13:36:14,700 INFO enumerate 9/672 T=26.002C SOC=0.3117 P=137.9kW solver=3.66s mode=ICNN_DFS_PGD
+2026-11-16 13:36:44,848 INFO enumerate 17/672 T=26.000C SOC=0.3217 P=135.6kW solver=3.72s mode=ICNN_DFS_PGD
+2026-11-16 13:37:15,579 INFO enumerate 25/672 T=26.079C SOC=0.3251 P=144.9kW solver=3.79s mode=ICNN_DFS_PGD
+2026-11-16 13:38:30,978 INFO enumerate 33/672 T=26.011C SOC=0.3176 P=261.5kW solver=4.46s mode=ICNN_DFS_PGD
+2026-11-16 13:40:56,548 INFO enumerate 41/672 T=26.008C SOC=0.3096 P=284.8kW solver=20.02s mode=ICNN_DFS_PGD
+2026-11-16 13:43:23,932 INFO enumerate 49/672 T=25.998C SOC=0.2922 P=215.3kW solver=21.32s mode=ICNN_DFS_PGD
+2026-11-16 13:45:38,502 INFO enumerate 57/672 T=26.008C SOC=0.2926 P=246.0kW solver=21.02s mode=ICNN_DFS_PGD
+2026-11-16 13:48:05,762 INFO enumerate 65/672 T=26.001C SOC=0.2919 P=385.1kW solver=20.70s mode=ICNN_DFS_PGD
+2026-11-16 13:50:09,357 INFO enumerate 73/672 T=25.996C SOC=0.2922 P=166.7kW solver=11.87s mode=ICNN_DFS_PGD
+2026-11-16 13:51:39,100 INFO enumerate 81/672 T=25.974C SOC=0.2947 P=145.4kW solver=8.49s mode=ICNN_DFS_PGD
+2026-11-16 13:52:32,472 INFO enumerate 89/672 T=25.968C SOC=0.2995 P=140.0kW solver=3.75s mode=ICNN_DFS_PGD
+2026-11-16 13:53:03,899 INFO enumerate 97/672 T=25.998C SOC=0.3045 P=139.6kW solver=3.73s mode=ICNN_DFS_PGD
+2026-11-16 13:53:35,341 INFO enumerate 105/672 T=25.998C SOC=0.3082 P=138.0kW solver=3.72s mode=ICNN_DFS_PGD
+2026-11-16 13:54:06,958 INFO enumerate 113/672 T=25.997C SOC=0.3112 P=134.4kW solver=3.73s mode=ICNN_DFS_PGD
+2026-11-16 13:54:37,973 INFO enumerate 121/672 T=26.023C SOC=0.3134 P=133.7kW solver=3.65s mode=ICNN_DFS_PGD
+2026-11-16 13:55:38,061 INFO enumerate 129/672 T=26.168C SOC=0.3122 P=149.0kW solver=9.94s mode=ICNN_DFS_PGD
+2026-11-16 13:57:18,799 INFO enumerate 137/672 T=26.048C SOC=0.3087 P=154.2kW solver=11.92s mode=ICNN_DFS_PGD
+2026-11-16 13:58:53,084 INFO enumerate 145/672 T=25.966C SOC=0.3065 P=138.4kW solver=8.61s mode=ICNN_DFS_PGD
+2026-11-16 14:00:10,542 INFO enumerate 153/672 T=26.167C SOC=0.3059 P=149.4kW solver=8.47s mode=ICNN_DFS_PGD
+2026-11-16 14:01:51,841 INFO enumerate 161/672 T=26.078C SOC=0.3044 P=155.5kW solver=12.24s mode=ICNN_DFS_PGD
+2026-11-16 14:03:22,475 INFO enumerate 169/672 T=25.977C SOC=0.3036 P=136.6kW solver=8.83s mode=ICNN_DFS_PGD
+2026-11-16 14:04:15,945 INFO enumerate 177/672 T=25.986C SOC=0.3060 P=135.3kW solver=3.76s mode=ICNN_DFS_PGD
+2026-11-16 14:04:45,951 INFO enumerate 185/672 T=25.982C SOC=0.3141 P=125.8kW solver=2.67s mode=ICNN_DFS_PGD
+2026-11-16 14:05:15,472 INFO enumerate 193/672 T=25.999C SOC=0.3233 P=126.2kW solver=2.66s mode=ICNN_DFS_PGD
+2026-11-16 14:05:44,777 INFO enumerate 201/672 T=25.999C SOC=0.3324 P=125.3kW solver=2.63s mode=ICNN_DFS_PGD
+2026-11-16 14:06:14,382 INFO enumerate 209/672 T=25.999C SOC=0.3340 P=123.9kW solver=2.62s mode=ICNN_DFS_PGD
+2026-11-16 14:06:44,607 INFO enumerate 217/672 T=26.053C SOC=0.3318 P=135.3kW solver=3.71s mode=ICNN_DFS_PGD
+2026-11-16 14:08:03,233 INFO enumerate 225/672 T=26.004C SOC=0.3241 P=175.5kW solver=12.94s mode=ICNN_DFS_PGD
+2026-11-16 14:09:48,483 INFO enumerate 233/672 T=26.004C SOC=0.3187 P=193.2kW solver=20.81s mode=ICNN_DFS_PGD
+2026-11-16 14:11:25,792 INFO enumerate 241/672 T=25.955C SOC=0.3130 P=165.9kW solver=8.36s mode=ICNN_DFS_PGD
+2026-11-16 14:13:05,873 INFO enumerate 249/672 T=26.088C SOC=0.3092 P=178.2kW solver=12.05s mode=ICNN_DFS_PGD
+2026-11-16 14:14:33,276 INFO enumerate 257/672 T=26.001C SOC=0.3069 P=337.3kW solver=9.81s mode=ICNN_DFS_PGD
+2026-11-16 14:15:38,130 INFO enumerate 265/672 T=25.983C SOC=0.3065 P=150.4kW solver=9.87s mode=ICNN_DFS_PGD
+2026-11-16 14:16:43,301 INFO enumerate 273/672 T=25.986C SOC=0.3074 P=143.6kW solver=3.77s mode=ICNN_DFS_PGD
+2026-11-16 14:17:14,886 INFO enumerate 281/672 T=25.981C SOC=0.3100 P=136.9kW solver=3.73s mode=ICNN_DFS_PGD
+2026-11-16 14:17:44,929 INFO enumerate 289/672 T=25.999C SOC=0.3205 P=133.8kW solver=3.74s mode=ICNN_DFS_PGD
+2026-11-16 14:18:15,169 INFO enumerate 297/672 T=25.999C SOC=0.3268 P=132.4kW solver=3.69s mode=ICNN_DFS_PGD
+2026-11-16 14:18:44,993 INFO enumerate 305/672 T=25.999C SOC=0.3309 P=132.9kW solver=3.97s mode=ICNN_DFS_PGD
+2026-11-16 14:19:15,095 INFO enumerate 313/672 T=26.054C SOC=0.3314 P=139.3kW solver=3.74s mode=ICNN_DFS_PGD
+2026-11-16 14:20:38,970 INFO enumerate 321/672 T=26.016C SOC=0.3234 P=206.2kW solver=12.52s mode=ICNN_DFS_PGD
+2026-11-16 14:22:59,984 INFO enumerate 329/672 T=26.009C SOC=0.3146 P=383.3kW solver=20.48s mode=ICNN_DFS_PGD
+2026-11-16 14:25:23,713 INFO enumerate 337/672 T=25.996C SOC=0.3074 P=197.1kW solver=20.56s mode=ICNN_DFS_PGD
+2026-11-16 14:27:37,732 INFO enumerate 345/672 T=26.003C SOC=0.3023 P=225.1kW solver=19.91s mode=ICNN_DFS_PGD
+2026-11-16 14:30:03,341 INFO enumerate 353/672 T=26.002C SOC=0.2995 P=369.6kW solver=20.54s mode=ICNN_DFS_PGD
+2026-11-16 14:32:03,958 INFO enumerate 361/672 T=25.961C SOC=0.2975 P=163.3kW solver=12.00s mode=ICNN_DFS_PGD
+2026-11-16 14:33:32,026 INFO enumerate 369/672 T=25.976C SOC=0.2990 P=140.4kW solver=8.59s mode=ICNN_DFS_PGD
+2026-11-16 14:34:14,559 INFO enumerate 377/672 T=25.968C SOC=0.3033 P=135.6kW solver=3.78s mode=ICNN_DFS_PGD
+2026-11-16 14:34:44,855 INFO enumerate 385/672 T=25.999C SOC=0.3157 P=131.8kW solver=2.73s mode=ICNN_DFS_PGD
+2026-11-16 14:35:15,254 INFO enumerate 393/672 T=25.999C SOC=0.3242 P=128.9kW solver=2.69s mode=ICNN_DFS_PGD
+2026-11-16 14:35:45,303 INFO enumerate 401/672 T=25.998C SOC=0.3295 P=126.9kW solver=2.66s mode=ICNN_DFS_PGD
+2026-11-16 14:36:16,579 INFO enumerate 409/672 T=26.103C SOC=0.3284 P=144.3kW solver=3.70s mode=ICNN_DFS_PGD
+2026-11-16 14:37:50,917 INFO enumerate 417/672 T=26.011C SOC=0.3198 P=221.2kW solver=20.03s mode=ICNN_DFS_PGD
+2026-11-16 14:40:16,756 INFO enumerate 425/672 T=26.005C SOC=0.3115 P=281.7kW solver=19.98s mode=ICNN_DFS_PGD
+2026-11-16 14:42:43,977 INFO enumerate 433/672 T=25.998C SOC=0.3060 P=202.1kW solver=20.14s mode=ICNN_DFS_PGD
+2026-11-16 14:44:46,948 INFO enumerate 441/672 T=25.919C SOC=0.3043 P=367.1kW solver=9.80s mode=ICNN_DFS_PGD
+2026-11-16 14:47:16,483 INFO enumerate 449/672 T=26.002C SOC=0.3013 P=373.7kW solver=20.63s mode=ICNN_DFS_PGD
+2026-11-16 14:49:07,925 INFO enumerate 457/672 T=25.890C SOC=0.3002 P=180.6kW solver=2.69s mode=ICNN_DFS_PGD
+2026-11-16 14:50:22,436 INFO enumerate 465/672 T=25.973C SOC=0.3008 P=144.3kW solver=8.50s mode=ICNN_DFS_PGD
+2026-11-16 14:51:11,025 INFO enumerate 473/672 T=25.969C SOC=0.3043 P=139.6kW solver=3.69s mode=ICNN_DFS_PGD
+2026-11-16 14:51:42,476 INFO enumerate 481/672 T=25.999C SOC=0.3083 P=138.9kW solver=3.66s mode=ICNN_DFS_PGD
+2026-11-16 14:52:13,973 INFO enumerate 489/672 T=25.998C SOC=0.3113 P=137.4kW solver=3.69s mode=ICNN_DFS_PGD
+2026-11-16 14:52:44,374 INFO enumerate 497/672 T=25.998C SOC=0.3188 P=134.3kW solver=3.69s mode=ICNN_DFS_PGD
+2026-11-16 15:02:19,824 INFO enumerate 505/672 T=26.122C SOC=0.3207 P=143.3kW solver=12.07s mode=ICNN_DFS_PGD
+2026-11-16 15:03:53,879 INFO enumerate 513/672 T=26.010C SOC=0.3125 P=269.8kW solver=5.60s mode=ICNN_DFS_PGD
+2026-11-16 15:06:58,907 INFO enumerate 521/672 T=26.005C SOC=0.3058 P=271.5kW solver=37.01s mode=ICNN_DFS_PGD
+2026-11-16 15:10:44,836 INFO enumerate 529/672 T=25.999C SOC=0.2889 P=221.1kW solver=38.65s mode=ICNN_DFS_PGD
+2026-11-16 15:15:46,895 INFO enumerate 537/672 T=26.012C SOC=0.2904 P=254.1kW solver=56.07s mode=ICNN_DFS_PGD
+2026-11-16 15:20:38,709 INFO enumerate 545/672 T=26.000C SOC=0.2808 P=267.3kW solver=38.66s mode=ICNN_DFS_PGD
+2026-11-16 15:56:21,208 INFO enumerate 553/672 T=25.993C SOC=0.2786 P=176.0kW solver=21.48s mode=ICNN_DFS_PGD
+2026-11-16 15:59:10,008 INFO enumerate 561/672 T=25.974C SOC=0.2847 P=151.6kW solver=9.74s mode=ICNN_DFS_PGD
+2026-11-16 16:01:22,319 INFO enumerate 569/672 T=25.968C SOC=0.2921 P=141.5kW solver=11.92s mode=ICNN_DFS_PGD
+2026-11-16 16:02:55,063 INFO enumerate 577/672 T=25.998C SOC=0.2990 P=140.4kW solver=10.26s mode=ICNN_DFS_PGD
+2026-11-16 16:04:31,598 INFO enumerate 585/672 T=25.998C SOC=0.3042 P=139.0kW solver=11.80s mode=ICNN_DFS_PGD
+2026-11-16 16:06:06,468 INFO enumerate 593/672 T=25.998C SOC=0.3081 P=138.4kW solver=13.09s mode=ICNN_DFS_PGD
+2026-11-16 16:07:52,884 INFO enumerate 601/672 T=26.125C SOC=0.3101 P=153.1kW solver=19.08s mode=ICNN_DFS_PGD
+2026-11-16 16:11:20,304 INFO enumerate 609/672 T=26.010C SOC=0.3060 P=233.5kW solver=38.00s mode=ICNN_DFS_PGD
+2026-11-16 16:16:09,044 INFO enumerate 617/672 T=26.004C SOC=0.2938 P=384.4kW solver=44.67s mode=ICNN_DFS_PGD
+2026-11-16 16:21:29,930 INFO enumerate 625/672 T=25.998C SOC=0.2942 P=361.4kW solver=45.22s mode=ICNN_DFS_PGD
+2026-11-16 16:26:23,368 INFO enumerate 633/672 T=26.006C SOC=0.2941 P=382.3kW solver=41.04s mode=ICNN_DFS_PGD
+2026-11-16 16:31:17,270 INFO enumerate 641/672 T=26.000C SOC=0.2925 P=262.3kW solver=61.05s mode=ICNN_DFS_PGD
+2026-11-16 16:34:48,354 INFO enumerate 649/672 T=25.994C SOC=0.2925 P=175.1kW solver=9.57s mode=ICNN_DFS_PGD
+2026-11-16 16:36:13,363 INFO enumerate 657/672 T=25.974C SOC=0.2949 P=150.8kW solver=9.27s mode=ICNN_DFS_PGD
+2026-11-16 16:37:10,400 INFO enumerate 665/672 T=25.967C SOC=0.2994 P=141.6kW solver=3.56s mode=ICNN_DFS_PGD
+2026-11-16 16:38:14,646 INFO enumerate 672/672 T=25.998C SOC=0.3036 P=141.2kW solver=8.19s mode=ICNN_DFS_PGD
+2026-11-16 16:38:14,896 INFO PyFMI unavailable (No module named 'pyfmi'); selecting FMPy
+2026-11-16 16:38:17,112 INFO baseline 1/672 T=25.758C SOC=0.3000 P=275.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:17,291 INFO baseline 9/672 T=26.002C SOC=0.3000 P=277.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:17,455 INFO baseline 17/672 T=26.000C SOC=0.3000 P=276.8kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:17,725 INFO baseline 25/672 T=26.079C SOC=0.3000 P=302.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:18,982 INFO baseline 33/672 T=26.011C SOC=0.3000 P=323.8kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:20,171 INFO baseline 41/672 T=26.005C SOC=0.3000 P=355.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:21,468 INFO baseline 49/672 T=25.998C SOC=0.3000 P=318.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:22,403 INFO baseline 57/672 T=26.006C SOC=0.3000 P=335.0kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:23,774 INFO baseline 65/672 T=26.001C SOC=0.3000 P=342.3kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:25,133 INFO baseline 73/672 T=25.950C SOC=0.3000 P=300.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:26,288 INFO baseline 81/672 T=25.974C SOC=0.3000 P=300.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:27,572 INFO baseline 89/672 T=25.968C SOC=0.3000 P=287.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:27,968 INFO baseline 97/672 T=25.998C SOC=0.3000 P=287.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:28,483 INFO baseline 105/672 T=25.998C SOC=0.3000 P=281.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:28,929 INFO baseline 113/672 T=25.997C SOC=0.3000 P=271.4kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:29,376 INFO baseline 121/672 T=26.023C SOC=0.3000 P=275.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:30,811 INFO baseline 129/672 T=26.170C SOC=0.3000 P=282.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:32,267 INFO baseline 137/672 T=26.047C SOC=0.3000 P=284.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:33,557 INFO baseline 145/672 T=25.967C SOC=0.3000 P=286.3kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:34,611 INFO baseline 153/672 T=26.169C SOC=0.3000 P=288.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:35,967 INFO baseline 161/672 T=26.083C SOC=0.3000 P=288.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:37,376 INFO baseline 169/672 T=25.978C SOC=0.3000 P=286.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:38,809 INFO baseline 177/672 T=25.986C SOC=0.3000 P=281.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:40,218 INFO baseline 185/672 T=25.982C SOC=0.3000 P=252.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:40,809 INFO baseline 193/672 T=25.999C SOC=0.3000 P=252.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:41,387 INFO baseline 201/672 T=25.999C SOC=0.3000 P=249.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:42,045 INFO baseline 209/672 T=25.999C SOC=0.3000 P=247.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:42,714 INFO baseline 217/672 T=26.053C SOC=0.3000 P=284.9kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:44,421 INFO baseline 225/672 T=26.006C SOC=0.3000 P=293.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:45,953 INFO baseline 233/672 T=26.000C SOC=0.3000 P=302.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:47,488 INFO baseline 241/672 T=25.955C SOC=0.3000 P=298.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:48,770 INFO baseline 249/672 T=26.088C SOC=0.3000 P=301.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:50,359 INFO baseline 257/672 T=26.004C SOC=0.3000 P=300.3kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:52,043 INFO baseline 265/672 T=25.984C SOC=0.3000 P=301.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:53,875 INFO baseline 273/672 T=25.986C SOC=0.3000 P=299.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:55,754 INFO baseline 281/672 T=25.981C SOC=0.3000 P=274.9kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:56,602 INFO baseline 289/672 T=25.999C SOC=0.3000 P=272.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:57,470 INFO baseline 297/672 T=25.999C SOC=0.3000 P=268.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:58,333 INFO baseline 305/672 T=25.999C SOC=0.3000 P=267.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:38:59,202 INFO baseline 313/672 T=26.054C SOC=0.3000 P=295.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:01,009 INFO baseline 321/672 T=26.008C SOC=0.3000 P=310.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:02,864 INFO baseline 329/672 T=26.009C SOC=0.3000 P=342.0kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:04,644 INFO baseline 337/672 T=25.995C SOC=0.3000 P=307.0kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:06,166 INFO baseline 345/672 T=26.003C SOC=0.3000 P=323.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:08,012 INFO baseline 353/672 T=26.002C SOC=0.3000 P=328.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:10,027 INFO baseline 361/672 T=25.915C SOC=0.3000 P=297.0kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:11,961 INFO baseline 369/672 T=25.976C SOC=0.3000 P=296.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:13,845 INFO baseline 377/672 T=25.968C SOC=0.3000 P=270.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:14,877 INFO baseline 385/672 T=25.999C SOC=0.3000 P=268.9kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:15,955 INFO baseline 393/672 T=25.999C SOC=0.3000 P=265.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:17,091 INFO baseline 401/672 T=25.998C SOC=0.3000 P=261.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:18,306 INFO baseline 409/672 T=26.103C SOC=0.3000 P=295.4kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:20,403 INFO baseline 417/672 T=26.011C SOC=0.3000 P=319.9kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:22,417 INFO baseline 425/672 T=26.005C SOC=0.3000 P=348.4kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:24,366 INFO baseline 433/672 T=25.998C SOC=0.3000 P=310.0kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:26,213 INFO baseline 441/672 T=26.010C SOC=0.3000 P=328.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:28,325 INFO baseline 449/672 T=26.002C SOC=0.3000 P=332.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:30,436 INFO baseline 457/672 T=25.891C SOC=0.3000 P=303.6kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:32,422 INFO baseline 465/672 T=25.973C SOC=0.3000 P=300.9kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:34,398 INFO baseline 473/672 T=25.969C SOC=0.3000 P=284.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:35,705 INFO baseline 481/672 T=25.999C SOC=0.3000 P=283.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:36,957 INFO baseline 489/672 T=25.998C SOC=0.3000 P=278.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:38,266 INFO baseline 497/672 T=25.998C SOC=0.3000 P=274.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:39,816 INFO baseline 505/672 T=26.123C SOC=0.3000 P=299.3kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:42,069 INFO baseline 513/672 T=26.010C SOC=0.3000 P=326.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:44,324 INFO baseline 521/672 T=26.003C SOC=0.3000 P=347.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:46,546 INFO baseline 529/672 T=25.999C SOC=0.3000 P=319.8kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:48,443 INFO baseline 537/672 T=26.008C SOC=0.3000 P=337.4kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:51,215 INFO baseline 545/672 T=25.999C SOC=0.3000 P=344.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:54,215 INFO baseline 553/672 T=25.993C SOC=0.3000 P=303.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:56,775 INFO baseline 561/672 T=25.974C SOC=0.3000 P=301.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:39:59,394 INFO baseline 569/672 T=25.968C SOC=0.3000 P=291.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:01,215 INFO baseline 577/672 T=25.998C SOC=0.3000 P=288.9kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:03,013 INFO baseline 585/672 T=25.998C SOC=0.3000 P=284.4kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:04,796 INFO baseline 593/672 T=25.998C SOC=0.3000 P=281.9kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:06,456 INFO baseline 601/672 T=26.126C SOC=0.3000 P=300.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:09,160 INFO baseline 609/672 T=26.010C SOC=0.3000 P=331.2kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:11,862 INFO baseline 617/672 T=26.005C SOC=0.3000 P=353.3kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:14,579 INFO baseline 625/672 T=25.998C SOC=0.3000 P=320.0kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:17,073 INFO baseline 633/672 T=26.007C SOC=0.3000 P=339.7kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:19,873 INFO baseline 641/672 T=26.000C SOC=0.3000 P=346.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:22,841 INFO baseline 649/672 T=25.994C SOC=0.3000 P=304.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:25,706 INFO baseline 657/672 T=25.974C SOC=0.3000 P=300.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:28,401 INFO baseline 665/672 T=25.967C SOC=0.3000 P=295.1kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:30,083 INFO baseline 672/672 T=25.998C SOC=0.3000 P=293.5kW solver=0.00s mode=all_on noTES26C baseline
+2026-11-16 16:40:30,286 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 16:41:51,126 INFO PHASE1 static algorithm audit completed
+2026-11-16 16:41:51,591 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 16:41:51,796 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 16:44:29,070 INFO PHASE1 static algorithm audit completed
+2026-11-16 16:44:29,423 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 16:44:29,742 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 16:47:48,894 INFO PHASE1 static algorithm audit completed
+2026-11-16 16:47:49,367 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html
+2026-11-16 16:50:20,421 INFO PHASE1 static algorithm audit completed
+2026-11-16 16:50:20,797 INFO REPORT file:///F:/MWORKSstudy/experiment_20261116/%E5%86%B7%E7%AB%99FMI%E5%8D%8F%E5%90%8C%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C%E5%8F%8AMPC%E9%97%AD%E7%8E%AF%E8%AF%84%E4%BC%B0%E6%8A%A5%E5%91%8A.html

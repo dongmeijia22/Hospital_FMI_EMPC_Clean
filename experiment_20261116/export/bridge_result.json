@@ -1,0 +1,72 @@
+{
+  "success": true,
+  "operations": [
+    {
+      "name": "working directory",
+      "result": true,
+      "message": "[2026-11-16 12:49:11] \u001b[32mMessage\u001b[39m(0):本地路径为“F:\\MWORKSstudy\\experiment_20261116\\export”。",
+      "errors": [
+        ""
+      ]
+    },
+    {
+      "name": "64-bit solver",
+      "result": true,
+      "message": "[2026-11-16 12:49:11] \u001b[32mMessage\u001b[39m(0):本地路径为“F:\\MWORKSstudy\\experiment_20261116\\export”。",
+      "errors": [
+        ""
+      ]
+    },
+    {
+      "name": "Modelica4",
+      "result": true,
+      "message": "[2026-11-16 12:49:11] \u001b[32mMessage\u001b[39m(0):本地路径为“F:\\MWORKSstudy\\experiment_20261116\\export”。",
+      "errors": [
+        ""
+      ]
+    },
+    {
+      "name": "Buildings13",
+      "result": true,
+      "message": "[2026-11-16 12:49:11] \u001b[32mMessage\u001b[39m(0):本地路径为“F:\\MWORKSstudy\\experiment_20261116\\export”。",
+      "errors": [
+        ""
+      ]
+    },
+    {
+      "name": "reload saved source",
+      "result": true,
+      "message": "[2026-11-16 12:49:11] \u001b[32mMessage\u001b[39m(0):本地路径为“F:\\MWORKSstudy\\experiment_20261116\\export”。",
+      "errors": [
+        ""
+      ]
+    },
+    {
+      "name": "check",
+      "result": true,
+      "message": "[2026-11-16 12:54:01] \u001b[32mMessage\u001b[39m(0):---- 检查模型: Model3_ThreeChillersPumps_PID ----\n正在解析模型...\n正在实例化模型...\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chi_on 的变型值 {true,true,true} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chi_TSet 的变型值 {279.15,279.15,279.15} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chp_speed 的变型值 {0.35,0.35,0.35} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_S_ch 的变型值 0 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_S_dis 的变型值 0 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_TRoomSet 的变型值 299.15 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_Q_int_conv 的变型值 250000 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_Q_int_rad 的变型值 300000 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Psychrometrics.Functions.BaseClasses.der_saturationPressureLiquid 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"weaDat.tWetBul_TDryBulXi\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_m_flow_der 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_m_flow_der2 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_dp_der 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_dp_der2 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Math.Functions.BaseClasses.der_spliceFunction 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Psychrometrics.Functions.BaseClasses.der_sublimationPressureIce 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"Buildings.Utilities.Psychrometrics.Functions.saturationPressure\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Math.Functions.BaseClasses.der_smoothTransition 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"Buildings.Utilities.Math.Functions.inverseXRegularized\"\n\u001b[33m警告\u001b[39m(5002): 方程 york1.vol.dynBal.medium.h = 4184*(york1.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york1.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york1.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\u001b[33m警告\u001b[39m(5002): 方程 york2.vol.dynBal.medium.h = 4184*(york2.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york2.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york2.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\u001b[33m警告\u001b[39m(5002): 方程 york3.vol.dynBal.medium.h = 4184*(york3.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york3.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york3.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\n模型有 0 个\u001b[31m错误\u001b[39m和 19 个\u001b[33m警告\u001b[39m.\n模型有 2591 个变量和 2591 个方程.\n\n检查模型用时: 00:00:43.910240.\n\n---- 检查完毕 ----",
+      "errors": [
+        ""
+      ]
+    },
+    {
+      "name": "translate",
+      "result": true,
+      "message": "[2026-11-16 12:55:12] \u001b[32mMessage\u001b[39m(0):---- 检查模型: Model3_ThreeChillersPumps_PID ----\n正在解析模型...\n正在实例化模型...\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chi_on 的变型值 {true,true,true} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chi_TSet 的变型值 {279.15,279.15,279.15} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chp_speed 的变型值 {0.35,0.35,0.35} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_S_ch 的变型值 0 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_S_dis 的变型值 0 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_TRoomSet 的变型值 299.15 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_Q_int_conv 的变型值 250000 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_Q_int_rad 的变型值 300000 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Psychrometrics.Functions.BaseClasses.der_saturationPressureLiquid 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"weaDat.tWetBul_TDryBulXi\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_m_flow_der 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_m_flow_der2 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_dp_der 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_dp_der2 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Math.Functions.BaseClasses.der_spliceFunction 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Psychrometrics.Functions.BaseClasses.der_sublimationPressureIce 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"Buildings.Utilities.Psychrometrics.Functions.saturationPressure\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Math.Functions.BaseClasses.der_smoothTransition 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"Buildings.Utilities.Math.Functions.inverseXRegularized\"\n\u001b[33m警告\u001b[39m(5002): 方程 york1.vol.dynBal.medium.h = 4184*(york1.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york1.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york1.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\u001b[33m警告\u001b[39m(5002): 方程 york2.vol.dynBal.medium.h = 4184*(york2.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york2.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york2.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\u001b[33m警告\u001b[39m(5002): 方程 york3.vol.dynBal.medium.h = 4184*(york3.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york3.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york3.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\n模型有 0 个\u001b[31m错误\u001b[39m和 19 个\u001b[33m警告\u001b[39m.\n模型有 2591 个变量和 2591 个方程.\n\n检查模型用时: 00:00:42.044851.\n\n---- 检查完毕 ----\n---- 翻译模型: Model3_ThreeChillersPumps_PID ----\n正在分析模型...\n\n原始模型\n  常量:467\n  参量:4644\n  输入变量:14\n  输出变量:24\n  变量:3305\n    微分变量:35\n  方程:3305\n约简后模型\n  常量:3557\n  参量:1767\n    自由参量:425\n    依赖参量:1342\n  时变变量:1238\n    状态变量:35\n  别名变量:1852\n  选取的缺省初始条件:4\n  线性方程系统撕裂前与撕裂后的变量数: { 52:10 }\n  非线性方程系统撕裂前与撕裂后的变量数: { 64:22, 7:1, 7:1, 7:1, 3:1, 182:26 }\n初值系统\n  非线性方程系统撕裂前与撕裂后的变量数: { 1:1, 1:1, 1:1 }\n\n注意:以下非线性迭代变量没有给定初始值\n  chi1.capFunT\n  chi1.vol1.steBal.Q_flow\n  chi2.capFunT\n  chi2.vol1.steBal.Q_flow\n  chi3.vol1.steBal.Q_flow\n缺省初始值取为0.\n\n翻译模型用时: 00:00:00.298065\n正在生成仿真代码...\n生成代码耗时: 00:00:00.262163\n生成代码完成\n---- 翻译完毕 ----\n---- 生成求解器 ----\n\n生成求解器耗时: 00:00:26.396163\n\n---- 生成求解器完毕 ----",
+      "errors": [
+        ""
+      ]
+    },
+    {
+      "name": "export",
+      "result": true,
+      "message": "[2026-11-16 12:56:21] \u001b[32mMessage\u001b[39m(0):---- 检查模型: Model3_ThreeChillersPumps_PID ----\n正在解析模型...\n正在实例化模型...\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chi_on 的变型值 {true,true,true} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chi_TSet 的变型值 {279.15,279.15,279.15} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_chp_speed 的变型值 {0.35,0.35,0.35} 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_S_ch 的变型值 0 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_S_dis 的变型值 0 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_TRoomSet 的变型值 299.15 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_Q_int_conv 的变型值 250000 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3209): 输入变量 u_Q_int_rad 的变型值 300000 覆盖其 start 属性值. 输入变量的变型方程被忽略.\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Psychrometrics.Functions.BaseClasses.der_saturationPressureLiquid 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"weaDat.tWetBul_TDryBulXi\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_m_flow_der 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_m_flow_der2 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_dp_der 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Fluid.BaseClasses.FlowModels.basicFlowFunction_dp_der2 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1.preDro\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Math.Functions.BaseClasses.der_spliceFunction 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"york1\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Psychrometrics.Functions.BaseClasses.der_sublimationPressureIce 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"Buildings.Utilities.Psychrometrics.Functions.saturationPressure\"\n\u001b[33m警告\u001b[39m(3403): 函数 Buildings.Utilities.Math.Functions.BaseClasses.der_smoothTransition 在导函数注解中被显式声明为导函数, 其 smoothOrder 注解被忽略.\n组件上下文：\"Buildings.Utilities.Math.Functions.inverseXRegularized\"\n\u001b[33m警告\u001b[39m(5002): 方程 york1.vol.dynBal.medium.h = 4184*(york1.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york1.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york1.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\u001b[33m警告\u001b[39m(5002): 方程 york2.vol.dynBal.medium.h = 4184*(york2.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york2.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york2.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\u001b[33m警告\u001b[39m(5002): 方程 york3.vol.dynBal.medium.h = 4184*(york3.vol.dynBal.medium.T+(-273.15)) 的单位不匹配:\n york3.vol.dynBal.medium.h 的单位为 J/kg,\n 4184*(york3.vol.dynBal.medium.T+(-273.15)) 的单位为 K.\n\n模型有 0 个\u001b[31m错误\u001b[39m和 19 个\u001b[33m警告\u001b[39m.\n模型有 2591 个变量和 2591 个方程.\n\n检查模型用时: 00:00:44.092842.\n\n---- 检查完毕 ----\n---- 翻译模型: Model3_ThreeChillersPumps_PID ----\n正在分析模型...\n\n原始模型\n  常量:467\n  参量:4644\n  输入变量:14\n  输出变量:24\n  变量:3305\n    微分变量:35\n  方程:3305\n约简后模型\n  常量:3557\n  参量:1767\n    自由参量:425\n    依赖参量:1342\n  时变变量:1238\n    状态变量:35\n  别名变量:1852\n  选取的缺省初始条件:4\n  线性方程系统撕裂前与撕裂后的变量数: { 52:10 }\n  非线性方程系统撕裂前与撕裂后的变量数: { 64:22, 7:1, 7:1, 7:1, 3:1, 182:26 }\n初值系统\n  非线性方程系统撕裂前与撕裂后的变量数: { 1:1, 1:1, 1:1 }\n\n注意:以下非线性迭代变量没有给定初始值\n  chi1.capFunT\n  chi1.vol1.steBal.Q_flow\n  chi2.capFunT\n  chi2.vol1.steBal.Q_flow\n  chi3.vol1.steBal.Q_flow\n缺省初始值取为0.\n\n翻译模型用时: 00:00:00.273617\n正在生成仿真代码...\n生成代码耗时: 00:00:00.343416\n生成代码完成\n---- 翻译完毕 ----\n---- 生成求解器 ----\n\n生成求解器耗时: 00:00:22.717466\n\n---- 生成求解器完毕 ----\n生成 FMU 成功，文件位置：F:\\MWORKSstudy\\experiment_20261116\\export",
+      "errors": [
+        ""
+      ]
+    }
+  ],
+  "ports": [
+    50699
+  ]
+}

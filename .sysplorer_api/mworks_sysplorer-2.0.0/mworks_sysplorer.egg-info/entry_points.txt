@@ -1,0 +1,3 @@
+[console_scripts]
+StartSysplorer = mworks.sysplorer:StartSysplorer
+

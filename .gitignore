@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+outputs/
+*.tmp
+*.bak
+.qa_edge*/

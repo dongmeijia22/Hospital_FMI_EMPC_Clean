@@ -1,0 +1,65 @@
+{
+  "fmu_latest_inputs": true,
+  "FMU_sha256": "4f25d8c0fa75d9d765210bedfebd86fff633ce02581cddcac6c745b7725b554e",
+  "physical_FMU_parameter_values": {
+    "E_tes_max": 13140000000.0,
+    "S_ch_max": 500000,
+    "S_dis_max": 700000,
+    "eta_ch": 0.95,
+    "eta_dis": 0.92,
+    "mov_chp1.riseTime": 60,
+    "mov_chp2.riseTime": 60,
+    "mov_chp3.riseTime": 60,
+    "mov_ctp1.riseTime": 60,
+    "mov_ctp2.riseTime": 60,
+    "mov_ctp3.riseTime": 60
+  },
+  "price_interval_end_to_beginning": true,
+  "enumerate": {
+    "steps": 672,
+    "last_time": 17539200.0,
+    "readback_max": {
+      "u_chi_on[1]": 0.0,
+      "u_chi_on[2]": 0.0,
+      "u_chi_on[3]": 0.0,
+      "u_chi_TSet[1]": 0.0,
+      "u_chi_TSet[2]": 0.0,
+      "u_chi_TSet[3]": 0.0,
+      "u_chp_speed[1]": 0.0,
+      "u_chp_speed[2]": 0.0,
+      "u_chp_speed[3]": 0.0,
+      "u_S_ch": 0.0,
+      "u_S_dis": 0.0,
+      "u_TRoomSet": 0.0,
+      "u_Q_int_conv": 0.0,
+      "u_Q_int_rad": 0.0
+    },
+    "tes_soc_update_max_error": 4.153899446635023e-13,
+    "complete672": true,
+    "note": "checks remain valid for partial prefix; complete672 separate",
+    "states_from_FMU": true
+  },
+  "baseline": {
+    "steps": 672,
+    "last_time": 17539200.0,
+    "readback_max": {
+      "u_chi_on[1]": 0.0,
+      "u_chi_on[2]": 0.0,
+      "u_chi_on[3]": 0.0,
+      "u_chi_TSet[1]": 0.0,
+      "u_chi_TSet[2]": 0.0,
+      "u_chi_TSet[3]": 0.0,
+      "u_chp_speed[1]": 0.0,
+      "u_chp_speed[2]": 0.0,
+      "u_chp_speed[3]": 0.0,
+      "u_S_ch": 0.0,
+      "u_S_dis": 0.0,
+      "u_TRoomSet": 0.0,
+      "u_Q_int_conv": 0.0,
+      "u_Q_int_rad": 0.0
+    },
+    "tes_soc_update_max_error": 0.0,
+    "complete672": true,
+    "note": "checks remain valid for partial prefix; complete672 separate"
+  }
+}

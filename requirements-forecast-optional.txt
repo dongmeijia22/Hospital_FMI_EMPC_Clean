@@ -1,0 +1,3 @@
+-r requirements.txt
+# Only for retained XGB/AdaBoost training and XGB inference, not FMI/ICNN main experiment.
+xgboost

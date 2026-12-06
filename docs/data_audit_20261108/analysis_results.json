@@ -1,0 +1,672 @@
+{
+  "seven_day": {
+    "quality": {
+      "rows": 672,
+      "valid_timestamps": 672,
+      "duplicates": 0,
+      "start": "2016-07-29 00:00:00",
+      "last": "2016-08-04 23:45:00",
+      "common_spacing_minutes": {
+        "15.0": 671
+      },
+      "gaps_gt_expected": 0,
+      "max_gap_minutes": 15.0,
+      "grid_expected_rows": 672,
+      "grid_missing_rows": 0
+    },
+    "raw_vs_revised_changed_rows": 32,
+    "csv_raw_xlsx_Total_max_difference_kw": 4.827099928661482e-07,
+    "csv_revised_xlsx_expanded_max_difference_kw": 4.827099928661482e-07,
+    "raw_week_energy_kwh": 235037.925102403,
+    "revised_week_energy_kwh": 236831.01049559776,
+    "max_kw": 2841.475,
+    "max_time": "2016-08-01 09:15:00",
+    "unit_status": "kW inferred from water-side formula and source project conventions; processed-series provenance requires teacher confirmation",
+    "integration": "0.25 h rectangle per 15-min record; assumes interval-average or zero-order hold, not verified meter averaging",
+    "week_Ta_range_c": [
+      25.66384277,
+      37.50667725
+    ]
+  },
+  "daily": [
+    {
+      "source_column": "CSV Total_origin / XLSX Total",
+      "date": "2016-07-29",
+      "n": 96,
+      "energy_kwh": 35053.80069935,
+      "q_peak_kw": 2388.36,
+      "q_min_kw": 742.84,
+      "valley_energy_kwh": 7600.0994491,
+      "peak_energy_kwh": 12452.866667,
+      "valley_max_kw": 2183.573333,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1653.4811650636793,
+      "textbook_Qs_kwh": 8598.102058331133,
+      "eta_adjusted_single_equivalent_qc_kw": 1706.2127983406995,
+      "eta_adjusted_E_swing_kwh": 8428.691223803055
+    },
+    {
+      "source_column": "CSV Total_origin / XLSX Total",
+      "date": "2016-07-30",
+      "n": 96,
+      "energy_kwh": 40535.4107802775,
+      "q_peak_kw": 2760.1,
+      "q_min_kw": 32.79453231,
+      "valley_energy_kwh": 7907.2820297775,
+      "peak_energy_kwh": 15617.729167,
+      "valley_max_kw": 2288.73,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1912.0476783149766,
+      "textbook_Qs_kwh": 9942.647927237878,
+      "eta_adjusted_single_equivalent_qc_kw": 1973.0253290505386,
+      "eta_adjusted_E_swing_kwh": 9746.74512550966
+    },
+    {
+      "source_column": "CSV Total_origin / XLSX Total",
+      "date": "2016-07-31",
+      "n": 96,
+      "energy_kwh": 37007.9766909395,
+      "q_peak_kw": 2543.03,
+      "q_min_kw": 1.312523958,
+      "valley_energy_kwh": 7156.557726700001,
+      "peak_energy_kwh": 14486.227083,
+      "valley_max_kw": 1965.226667,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1745.6592778745046,
+      "textbook_Qs_kwh": 9077.428244947425,
+      "eta_adjusted_single_equivalent_qc_kw": 1801.3305892945903,
+      "eta_adjusted_E_swing_kwh": 8898.573111115275
+    },
+    {
+      "source_column": "CSV Total_origin / XLSX Total",
+      "date": "2016-08-01",
+      "n": 96,
+      "energy_kwh": 39463.61270829075,
+      "q_peak_kw": 2841.475,
+      "q_min_kw": 6.953333333,
+      "valley_energy_kwh": 8419.549583299999,
+      "peak_energy_kwh": 14867.49541675,
+      "valley_max_kw": 2236.055,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1861.4911654854127,
+      "textbook_Qs_kwh": 9679.754060524147,
+      "eta_adjusted_single_equivalent_qc_kw": 1920.8565042390653,
+      "eta_adjusted_E_swing_kwh": 9489.03113094098
+    },
+    {
+      "source_column": "CSV Total_origin / XLSX Total",
+      "date": "2016-08-02",
+      "n": 96,
+      "energy_kwh": 33276.950416625,
+      "q_peak_kw": 2371.736667,
+      "q_min_kw": 349.3,
+      "valley_energy_kwh": 7509.117916699999,
+      "peak_energy_kwh": 12045.507916325,
+      "valley_max_kw": 2243.28,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1569.6674724823113,
+      "textbook_Qs_kwh": 8162.270856908019,
+      "eta_adjusted_single_equivalent_qc_kw": 1619.726179696322,
+      "eta_adjusted_E_swing_kwh": 8001.447327699831
+    },
+    {
+      "source_column": "CSV Total_origin / XLSX Total",
+      "date": "2016-08-03",
+      "n": 96,
+      "energy_kwh": 25530.580833525,
+      "q_peak_kw": 1803.2,
+      "q_min_kw": 461.09,
+      "valley_energy_kwh": 5154.645416650001,
+      "peak_energy_kwh": 9824.9579166,
+      "valley_max_kw": 1752.45,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1204.272680826651,
+      "textbook_Qs_kwh": 6262.217940298585,
+      "eta_adjusted_single_equivalent_qc_kw": 1242.6784798842043,
+      "eta_adjusted_E_swing_kwh": 6138.831690627969
+    },
+    {
+      "source_column": "CSV Total_origin / XLSX Total",
+      "date": "2016-08-04",
+      "n": 96,
+      "energy_kwh": 24169.59297339525,
+      "q_peak_kw": 2209.333333,
+      "q_min_kw": 0.0,
+      "valley_energy_kwh": 4763.187916725,
+      "peak_energy_kwh": 9761.1329164,
+      "valley_max_kw": 1582.0,
+      "discharge_700_if_loadlimited_kwh": 4862.6375,
+      "textbook_single_equivalent_qc_kw": 1140.075140254493,
+      "textbook_Qs_kwh": 5928.390729323363,
+      "eta_adjusted_single_equivalent_qc_kw": 1176.4335974745557,
+      "eta_adjusted_E_swing_kwh": 5811.581971524304
+    },
+    {
+      "source_column": "CSV Total / XLSX expanded load",
+      "date": "2016-07-29",
+      "n": 96,
+      "energy_kwh": 35053.80069935,
+      "q_peak_kw": 2388.36,
+      "q_min_kw": 742.84,
+      "valley_energy_kwh": 7600.0994491,
+      "peak_energy_kwh": 12452.866667,
+      "valley_max_kw": 2183.573333,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1653.4811650636793,
+      "textbook_Qs_kwh": 8598.102058331133,
+      "eta_adjusted_single_equivalent_qc_kw": 1706.2127983406995,
+      "eta_adjusted_E_swing_kwh": 8428.691223803055
+    },
+    {
+      "source_column": "CSV Total / XLSX expanded load",
+      "date": "2016-07-30",
+      "n": 96,
+      "energy_kwh": 40790.135062400004,
+      "q_peak_kw": 2760.1,
+      "q_min_kw": 517.8633217,
+      "valley_energy_kwh": 8162.006311900001,
+      "peak_energy_kwh": 15617.729167,
+      "valley_max_kw": 2288.73,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1924.0629746415098,
+      "textbook_Qs_kwh": 10005.127468135852,
+      "eta_adjusted_single_equivalent_qc_kw": 1985.4238085744328,
+      "eta_adjusted_E_swing_kwh": 9807.993614357696
+    },
+    {
+      "source_column": "CSV Total / XLSX expanded load",
+      "date": "2016-07-31",
+      "n": 96,
+      "energy_kwh": 37462.223559875,
+      "q_peak_kw": 2543.03,
+      "q_min_kw": 354.8428114,
+      "valley_energy_kwh": 7300.313768375,
+      "peak_energy_kwh": 14486.227083,
+      "valley_max_kw": 1965.226667,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1767.086016975236,
+      "textbook_Qs_kwh": 9188.847288271227,
+      "eta_adjusted_single_equivalent_qc_kw": 1823.4406545634417,
+      "eta_adjusted_E_swing_kwh": 9007.796833543402
+    },
+    {
+      "source_column": "CSV Total / XLSX expanded load",
+      "date": "2016-08-01",
+      "n": 96,
+      "energy_kwh": 39774.231874975,
+      "q_peak_kw": 2841.475,
+      "q_min_kw": 526.3766667,
+      "valley_energy_kwh": 8419.549583299999,
+      "peak_energy_kwh": 14867.49541675,
+      "valley_max_kw": 2236.055,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1876.1430129705188,
+      "textbook_Qs_kwh": 9755.943667446698,
+      "eta_adjusted_single_equivalent_qc_kw": 1935.975617916699,
+      "eta_adjusted_E_swing_kwh": 9563.719552508492
+    },
+    {
+      "source_column": "CSV Total / XLSX expanded load",
+      "date": "2016-08-02",
+      "n": 96,
+      "energy_kwh": 33486.192083375005,
+      "q_peak_kw": 2371.736667,
+      "q_min_kw": 684.8766667,
+      "valley_energy_kwh": 7509.117916699999,
+      "peak_energy_kwh": 12045.507916325,
+      "valley_max_kw": 2243.28,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1579.5373624233494,
+      "textbook_Qs_kwh": 8213.594284601417,
+      "eta_adjusted_single_equivalent_qc_kw": 1629.9108330757665,
+      "eta_adjusted_E_swing_kwh": 8051.759515394286
+    },
+    {
+      "source_column": "CSV Total / XLSX expanded load",
+      "date": "2016-08-03",
+      "n": 96,
+      "energy_kwh": 25560.45916685,
+      "q_peak_kw": 1803.2,
+      "q_min_kw": 500.6516667,
+      "valley_energy_kwh": 5184.523749975,
+      "peak_energy_kwh": 9824.9579166,
+      "valley_max_kw": 1752.45,
+      "discharge_700_if_loadlimited_kwh": 4900.0,
+      "textbook_single_equivalent_qc_kw": 1205.6820361721698,
+      "textbook_Qs_kwh": 6269.546588095283,
+      "eta_adjusted_single_equivalent_qc_kw": 1244.1327813777696,
+      "eta_adjusted_E_swing_kwh": 6146.015940006181
+    },
+    {
+      "source_column": "CSV Total / XLSX expanded load",
+      "date": "2016-08-04",
+      "n": 96,
+      "energy_kwh": 24703.96804877275,
+      "q_peak_kw": 2209.333333,
+      "q_min_kw": 5.943484577,
+      "valley_energy_kwh": 4832.530208374999,
+      "peak_energy_kwh": 9761.1329164,
+      "valley_max_kw": 1582.0,
+      "discharge_700_if_loadlimited_kwh": 4862.6375,
+      "textbook_single_equivalent_qc_kw": 1165.2815117345638,
+      "textbook_Qs_kwh": 6059.463861019732,
+      "eta_adjusted_single_equivalent_qc_kw": 1202.4438324428932,
+      "eta_adjusted_E_swing_kwh": 5940.072532267892
+    }
+  ],
+  "station_csv": {
+    "rows": 1259,
+    "valid_timestamps": 1259,
+    "duplicates": 0,
+    "start": "2016-08-11 00:00:00",
+    "last": "2016-08-17 20:05:00",
+    "common_spacing_minutes": {
+      "5.0": 1248,
+      "10.0": 3,
+      "400.0": 1,
+      "510.0": 1,
+      "630.0": 1,
+      "555.0": 1
+    },
+    "gaps_gt_expected": 10,
+    "max_gap_minutes": 630.0,
+    "grid_expected_rows": 1970,
+    "grid_missing_rows": 711,
+    "q_peak_kw": 1876.21,
+    "unit_status": "kW probable; original load provenance not documented"
+  },
+  "case_Sheet1": {
+    "rows": 347,
+    "valid_timestamps": 347,
+    "duplicates": 0,
+    "start": "2016-08-12 04:25:00",
+    "last": "2016-08-14 04:10:00",
+    "common_spacing_minutes": {
+      "5.0": 344,
+      "510.0": 1,
+      "635.0": 1
+    },
+    "gaps_gt_expected": 2,
+    "max_gap_minutes": 635.0,
+    "grid_expected_rows": 574,
+    "grid_missing_rows": 227,
+    "missing_by_column": {
+      "日期 时间": 0,
+      "original load": 0,
+      "expanded load": 0,
+      "moving average load": 0
+    }
+  },
+  "case_Sheet2": {
+    "rows": 98,
+    "valid_timestamps": 98,
+    "duplicates": 0,
+    "start": "2016-08-12 04:25:00",
+    "last": "2016-08-12 20:55:00",
+    "common_spacing_minutes": {
+      "5.0": 96,
+      "510.0": 1
+    },
+    "gaps_gt_expected": 1,
+    "max_gap_minutes": 510.0,
+    "grid_expected_rows": 199,
+    "grid_missing_rows": 101,
+    "missing_by_column": {
+      "日期 时间": 0,
+      "original load": 8,
+      "expanded load": 8,
+      "moving average load": 0
+    }
+  },
+  "station_workbook": {
+    "1#冷机": {
+      "rows": 1200,
+      "valid_timestamps": 1200,
+      "duplicates": 0,
+      "start": "2016-07-19 20:33:30",
+      "last": "2016-09-09 16:35:00",
+      "common_spacing_minutes": {
+        "5.0": 1104,
+        "15.0": 65,
+        "1.0": 10,
+        "10.0": 3,
+        "405.0": 1,
+        "8769.283333333333": 1
+      },
+      "gaps_gt_expected": 85,
+      "max_gap_minutes": 47925.0,
+      "grid_expected_rows": 14929,
+      "grid_missing_rows": 14862,
+      "q_valid": 1200,
+      "q_range_kw": [
+        632.8350000000003,
+        2174.7599999999998
+      ],
+      "outlet_range_c": [
+        5.3,
+        10.7
+      ],
+      "q_formula_valid_rows": 1200,
+      "q_formula_abs_median_kw": 0.0,
+      "q_formula_abs_max_kw": 4.547473508864641e-13,
+      "q_formula": "Q_kW=flow_m3h*(Tin_C-Tout_C)*4.2/3.6, rho=1000 kg/m3",
+      "first_example": {
+        "excel_row": 2,
+        "q_kw": 1649.2000000000005,
+        "flow_m3h": 294.5,
+        "tin_c": 14.9,
+        "tout_c": 10.1
+      }
+    },
+    "2#冷机": {
+      "rows": 2228,
+      "valid_timestamps": 2217,
+      "duplicates": 0,
+      "start": "2016-08-01 22:45:00",
+      "last": "2016-08-17 20:05:00",
+      "common_spacing_minutes": {
+        "5.0": 2189,
+        "10.0": 12,
+        "510.0": 2,
+        "1340.0": 1,
+        "280.0": 1,
+        "355.0": 1
+      },
+      "gaps_gt_expected": 27,
+      "max_gap_minutes": 4675.0,
+      "grid_expected_rows": 4577,
+      "grid_missing_rows": 2360,
+      "q_valid": 2217,
+      "q_range_kw": [
+        427.70000000000005,
+        1901.0249999999999
+      ],
+      "outlet_range_c": [
+        5.5,
+        10.1
+      ],
+      "q_formula_valid_rows": 2217,
+      "q_formula_abs_median_kw": 0.0,
+      "q_formula_abs_max_kw": 4.547473508864641e-13,
+      "q_formula": "Q_kW=flow_m3h*(Tin_C-Tout_C)*4.2/3.6, rho=1000 kg/m3",
+      "first_example": {
+        "excel_row": 2,
+        "q_kw": 1516.0599999999997,
+        "flow_m3h": 309.4,
+        "tin_c": 12.7,
+        "tout_c": 8.5
+      }
+    },
+    "3#冷机": {
+      "rows": 4207,
+      "valid_timestamps": 4196,
+      "duplicates": 0,
+      "start": "2016-07-21 10:15:00",
+      "last": "2016-10-06 16:55:00",
+      "common_spacing_minutes": {
+        "5.0": 3830,
+        "15.0": 164,
+        "45.0": 29,
+        "55.0": 27,
+        "40.0": 26,
+        "50.0": 24
+      },
+      "gaps_gt_expected": 365,
+      "max_gap_minutes": 49695.0,
+      "grid_expected_rows": 22257,
+      "grid_missing_rows": 18061,
+      "q_valid": 4196,
+      "q_range_kw": [
+        13.474999999999953,
+        632.4266666666667
+      ],
+      "outlet_range_c": [
+        6.2,
+        15.1
+      ],
+      "q_formula_valid_rows": 4196,
+      "q_formula_abs_median_kw": 0.0,
+      "q_formula_abs_max_kw": 2.2737367544323206e-13,
+      "q_formula": "Q_kW=flow_m3h*(Tin_C-Tout_C)*4.2/3.6, rho=1000 kg/m3",
+      "first_example": {
+        "excel_row": 2,
+        "q_kw": 545.5450000000001,
+        "flow_m3h": 119.9,
+        "tin_c": 12.5,
+        "tout_c": 8.6
+      }
+    }
+  },
+  "engineering_keyword_hits": [],
+  "tariffs": [
+    {
+      "file": "广东省_2026-01-30.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-01-31.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-02-01.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-02-02.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-02-03.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-02-04.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-02-05.csv",
+      "rows": 92,
+      "first": "00:15",
+      "last": "23:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 4,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-02-06_虚拟.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": true
+    },
+    {
+      "file": "广东省_2026-03-08.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-03-09.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-03-10.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-03-11.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-03-12.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-03-13.csv",
+      "rows": 96,
+      "first": "00:15",
+      "last": "24:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 0,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    },
+    {
+      "file": "广东省_2026-03-14.csv",
+      "rows": 92,
+      "first": "00:15",
+      "last": "23:00",
+      "columns": [
+        "time",
+        "日前价格(元/MWh)",
+        "实时价格(元/MWh)"
+      ],
+      "missing_96_count": 4,
+      "price_unit": "yuan/MWh, divide by 1000 for yuan/kWh",
+      "virtual": false
+    }
+  ],
+  "conditional_limits": {
+    "chiller_nominal_assumed_kw": 717,
+    "cf_assumed": 0.65,
+    "eta_ch_assumed": 0.95,
+    "eta_dis_assumed": 0.92,
+    "ice_power_kw": 466.05,
+    "eight_hour_stored_increment_kwh": 3541.98,
+    "eight_hour_deliverable_kwh": 3258.6216,
+    "tank_3650_95to05_deliverable_kwh": 3022.2000000000003,
+    "uniform_seven_peak_hour_kw": 431.7428571428572,
+    "700kw_fraction_of_dataset_peak": 0.24635092689536245,
+    "60percent_of_dataset_peak_kw": 1704.885,
+    "70percent_of_dataset_peak_kw": 1989.0324999999998,
+    "tank_state_capacity_for700_7h_95to05_kwh": 5917.874396135265,
+    "charge_power_for700_7h_8h_kw": 700.8009153318078,
+    "chiller_airconditioning_nominal_for700_7h_cf065_kw": 1078.1552543566272,
+    "tank_3650_95to05_at700_hours": 4.317428571428572,
+    "single_unit_cannot_also_cover_night_load_note": "These limits assume all 8h ice capacity available, with other chillers handling concurrent building load."
+  }
+}

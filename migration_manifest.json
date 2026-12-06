@@ -1,0 +1,1218 @@
+{
+  "created": "2026-12-05T21:36:05.413867",
+  "destination": "F:\\myworkspace\\Hospital_FMI_EMPC_Clean",
+  "copied_files": [
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\__init__.py",
+      "target": "cooling_load_pred/__init__.py",
+      "original_sha256": "a35b03b54c7a307a115369833d6585428b82fc9b3aa532dfbbcc5961976281da",
+      "copied_sha256": "a35b03b54c7a307a115369833d6585428b82fc9b3aa532dfbbcc5961976281da",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\AdaBoost.py",
+      "target": "cooling_load_pred/AdaBoost.py",
+      "original_sha256": "7476a139bc42730338aac095db2516dcc0e331260dd30c88c816774630ce7a3a",
+      "copied_sha256": "b71f80f3bfc39d4d71aa8ef4d3d4fa5e1cec3c5458b94a234b85af5174821f5f",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\predictor.py",
+      "target": "cooling_load_pred/predictor.py",
+      "original_sha256": "23468d4c6edb8be48de4a94211370ab25eb8d2802a67ad862f273b685f811bcb",
+      "copied_sha256": "68eb249ec315953a29937cf54ee5f4d3232615c7fad63046c093bf1ada814114",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\RNN.py",
+      "target": "cooling_load_pred/RNN.py",
+      "original_sha256": "3df4249cc5c834866580961bb2546410e1ac991e75e1427e5c33dc0467b8d940",
+      "copied_sha256": "6babf5d96ae47113f7c37e06c5732d34f7fdd44a7dc662e0626092ff2ee74650",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\test_pipeline.py",
+      "target": "cooling_load_pred/test_pipeline.py",
+      "original_sha256": "21e9fce3f7099a01757de17f949413e5db92733d2883c49a7202f47a9c511864",
+      "copied_sha256": "ed6b6b35b316410ff71cf6fdad2160a32fc2b8bb82fcd3aa91a3806866ff2461",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\train_pipeline.py",
+      "target": "cooling_load_pred/train_pipeline.py",
+      "original_sha256": "4480f43b5f66c47a1650273b9164af519fb7c59aabb8727b7ab7fa8114b99fdc",
+      "copied_sha256": "432343c4c29054b989a37e17f62916d250449685d4f7e0dbd7d05e9b1ea97895",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\utils.py",
+      "target": "cooling_load_pred/utils.py",
+      "original_sha256": "00b57ce614836cf1143eebf21feb422126e691fe214cc01bad27f1e220671a49",
+      "copied_sha256": "048cec51b4704765dcea45eea99c82760764faa77c56908fac29704ab00cfa05",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\XGBoost_v2.py",
+      "target": "cooling_load_pred/XGBoost_v2.py",
+      "original_sha256": "8d307f641ba62cf3d53dc32c5b2dd59aac335ad2e0d5acf1a884b73014a2543c",
+      "copied_sha256": "0eaab89feca87507c3f47958497bb76443a4672d2a7bb99ec4c77e82775c2be4",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\All_ICNN_optim\\BinarySolver_V2.py",
+      "target": "numerical_experiment/chilled_water_optimization/All_ICNN_optim/BinarySolver_V2.py",
+      "original_sha256": "bc05a3931931167bd066a47fc66d8eaecce957def1576e13bec5411bf55ae1c5",
+      "copied_sha256": "bc05a3931931167bd066a47fc66d8eaecce957def1576e13bec5411bf55ae1c5",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\All_ICNN_optim\\BinarySolverWithConstraint.py",
+      "target": "numerical_experiment/chilled_water_optimization/All_ICNN_optim/BinarySolverWithConstraint.py",
+      "original_sha256": "6711319f9c37d1eb4dc156bea27a5925b908d8a44bf6f2980e369e3e793ea511",
+      "copied_sha256": "6711319f9c37d1eb4dc156bea27a5925b908d8a44bf6f2980e369e3e793ea511",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\All_ICNN_optim\\BinaryTree.py",
+      "target": "numerical_experiment/chilled_water_optimization/All_ICNN_optim/BinaryTree.py",
+      "original_sha256": "a652c027c13de70a1b69af61aa36c33683fe32f9fdfdac1593cdaa0b92cb6cce",
+      "copied_sha256": "a652c027c13de70a1b69af61aa36c33683fe32f9fdfdac1593cdaa0b92cb6cce",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\All_ICNN_optim\\case_study.py",
+      "target": "numerical_experiment/chilled_water_optimization/All_ICNN_optim/case_study.py",
+      "original_sha256": "21fee02af709c14b8cc9ca73e8bc11d6fe5996febd126f526c66e301545ece3d",
+      "copied_sha256": "21fee02af709c14b8cc9ca73e8bc11d6fe5996febd126f526c66e301545ece3d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\All_ICNN_optim\\IcnnBasedOptimizer.py",
+      "target": "numerical_experiment/chilled_water_optimization/All_ICNN_optim/IcnnBasedOptimizer.py",
+      "original_sha256": "57b73ba018ce027d50cc75cb6720ec04c24c46eccf01409795e827eebcff4e43",
+      "copied_sha256": "57b73ba018ce027d50cc75cb6720ec04c24c46eccf01409795e827eebcff4e43",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\All_ICNN_optim\\optimizer_adapter.py",
+      "target": "numerical_experiment/chilled_water_optimization/All_ICNN_optim/optimizer_adapter.py",
+      "original_sha256": "8f67b26bb4257505891a41495fa5b2f6bb326a552d3589698d247245c8d7e4c8",
+      "copied_sha256": "8f67b26bb4257505891a41495fa5b2f6bb326a552d3589698d247245c8d7e4c8",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\All_ICNN_optim\\prune_4.py",
+      "target": "numerical_experiment/chilled_water_optimization/All_ICNN_optim/prune_4.py",
+      "original_sha256": "77b67a971b2488a7680bbd3f7b0d5dc6d7ce6ddc14555fcdb50ef8c97caa7478",
+      "copied_sha256": "77b67a971b2488a7680bbd3f7b0d5dc6d7ce6ddc14555fcdb50ef8c97caa7478",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\conf\\determinisitcs.py",
+      "target": "numerical_experiment/chilled_water_optimization/conf/determinisitcs.py",
+      "original_sha256": "78d95e1e6f221930f2a79df73bdd057051af41c3a8e8986a346b26af56eb9768",
+      "copied_sha256": "78d95e1e6f221930f2a79df73bdd057051af41c3a8e8986a346b26af56eb9768",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\conf\\tes_spec.py",
+      "target": "numerical_experiment/chilled_water_optimization/conf/tes_spec.py",
+      "original_sha256": "3a77bb1a82ab7d225e93d96f914e38b7beec7497e0a7a01138b3492da29760f0",
+      "copied_sha256": "3a77bb1a82ab7d225e93d96f914e38b7beec7497e0a7a01138b3492da29760f0",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\conf\\torch_utils.py",
+      "target": "numerical_experiment/chilled_water_optimization/conf/torch_utils.py",
+      "original_sha256": "a1e5e609dae73d10caea8d97218b6ae469c499b561a1ead766287485fc6a2461",
+      "copied_sha256": "a1e5e609dae73d10caea8d97218b6ae469c499b561a1ead766287485fc6a2461",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\Deterministic_optimizer.py",
+      "target": "numerical_experiment/chilled_water_optimization/Deterministic_optimizer.py",
+      "original_sha256": "6433d239dc1780c31c4a0d7d0ce04b7b29d60a10069bdb73e39341c30c8c4a4c",
+      "copied_sha256": "6433d239dc1780c31c4a0d7d0ce04b7b29d60a10069bdb73e39341c30c8c4a4c",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\optim\\adam_optim_torch.py",
+      "target": "numerical_experiment/chilled_water_optimization/optim/adam_optim_torch.py",
+      "original_sha256": "d88b8c45545190e31871c67fafbcf296d20f6ccfea34128c497957f7d9c3dfba",
+      "copied_sha256": "d88b8c45545190e31871c67fafbcf296d20f6ccfea34128c497957f7d9c3dfba",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\optim\\BFGS_optim_torch.py",
+      "target": "numerical_experiment/chilled_water_optimization/optim/BFGS_optim_torch.py",
+      "original_sha256": "01dd2c238f7006395a117fc7204c70bf3565ebb6c46594f9d7294a641ed1014b",
+      "copied_sha256": "01dd2c238f7006395a117fc7204c70bf3565ebb6c46594f9d7294a641ed1014b",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\optim\\ELR_strategy.py",
+      "target": "numerical_experiment/chilled_water_optimization/optim/ELR_strategy.py",
+      "original_sha256": "54379d47d199206011df688a3693d2c40bb98e9b971a5ba90612d10b3a672349",
+      "copied_sha256": "54379d47d199206011df688a3693d2c40bb98e9b971a5ba90612d10b3a672349",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\optim\\PSO_optim_MIP_torch.py",
+      "target": "numerical_experiment/chilled_water_optimization/optim/PSO_optim_MIP_torch.py",
+      "original_sha256": "a3eb44d5d34706641c5317719dfc0e5a3798622e52b77bd48d87f9925309d213",
+      "copied_sha256": "a3eb44d5d34706641c5317719dfc0e5a3798622e52b77bd48d87f9925309d213",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\optim\\PSO_optim_torch.py",
+      "target": "numerical_experiment/chilled_water_optimization/optim/PSO_optim_torch.py",
+      "original_sha256": "73912a8956d6f053001c78cf123af90ce6a43a6b5226f2334ee6c18790ce755b",
+      "copied_sha256": "73912a8956d6f053001c78cf123af90ce6a43a6b5226f2334ee6c18790ce755b",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\optim\\SGD_optim_torch.py",
+      "target": "numerical_experiment/chilled_water_optimization/optim/SGD_optim_torch.py",
+      "original_sha256": "ed2576856388254ffe44ecb5b4a32454e75743370fbecdae6bf1c7d5f59623f0",
+      "copied_sha256": "ed2576856388254ffe44ecb5b4a32454e75743370fbecdae6bf1c7d5f59623f0",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\utils.py",
+      "target": "numerical_experiment/chilled_water_optimization/utils.py",
+      "original_sha256": "63ea722d20363d7fc7c84042e95b389710f7f547ca7ea0e67d82a63d24f5cfe4",
+      "copied_sha256": "7e7ab8039923fe877660c42cf5885eeb8c39a430832a3805ee41ab9504fbf7d7",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\src\\FICNN.py",
+      "target": "src/FICNN.py",
+      "original_sha256": "07638f466b338cc029b5b382e8ca3556f7308b889882374850deb2b2b438d0ff",
+      "copied_sha256": "b10753c5201b3118c71604641516910110dd012930005670b07575142328df15",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\src\\IsolationForest.py",
+      "target": "src/IsolationForest.py",
+      "original_sha256": "5470c915c549e48fa8786e66fc8e839c8ee0459c5a00f9e05de1ee08e316bc04",
+      "copied_sha256": "5470c915c549e48fa8786e66fc8e839c8ee0459c5a00f9e05de1ee08e316bc04",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\src\\PICNN.py",
+      "target": "src/PICNN.py",
+      "original_sha256": "2b981b67ea1048c902e651607920e4839a0e1c64bbbe920f2ffc20399d3d594c",
+      "copied_sha256": "2b981b67ea1048c902e651607920e4839a0e1c64bbbe920f2ffc20399d3d594c",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\run_cosim_audit_and_report.py",
+      "target": "run_cosim_audit_and_report.py",
+      "original_sha256": "335be2a20a1781b952252f260bd81a33fc489f0c9be7c7aa1f36f7537028f8e9",
+      "copied_sha256": "b0ddfa92f8f5b240f2cc2d7affada08acec10de68d860191ff96992bc31df049",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\MWORKSstudy\\run_cosimulation_empc.py",
+      "target": "run_cosimulation_empc.py",
+      "original_sha256": "164df4cf6d316ccdc938af4ea97c85a4aa708a899e00c71ea8b91a001c526b21",
+      "copied_sha256": "27b1c2174240f55a82ae6ec6c4c75c60eafee914d2e6bef248d46445f03c6860",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\MWORKSstudy\\refactor_hospital_internal_loads.py",
+      "target": "refactor_hospital_internal_loads.py",
+      "original_sha256": "f7616da79b5674680fb0b5901cc066b2c1deaceb35a946cf3ee6a0b160cbc24b",
+      "copied_sha256": "48adf30a332abf18cb478477544b0dd6b1f04b22b2e4feaf5aa3eef60d78df64",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\MWORKSstudy\\prepare_hangzhou_2016_weather.py",
+      "target": "prepare_hangzhou_2016_weather.py",
+      "original_sha256": "91777bb93dcf91bccf252b34c908ee221a2a672d4f6268e965682e8bb2986e3c",
+      "copied_sha256": "48f85227afcdcd66df2970ea8bdd94e10d992eaed64e8f143f03ee7eb0ede91e",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\MWORKSstudy\\hospital_internal_loads_7days.csv",
+      "target": "hospital_internal_loads_7days.csv",
+      "original_sha256": "e1c5eae808bcf3ebba68c9c542f06f2c32d5b8c12cddead04a3aaa3fc5cc33a1",
+      "copied_sha256": "e1c5eae808bcf3ebba68c9c542f06f2c32d5b8c12cddead04a3aaa3fc5cc33a1",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\hospital_internal_loads_7days_metadata.json",
+      "target": "hospital_internal_loads_7days_metadata.json",
+      "original_sha256": "8d137beba717a139facfdae74eee50de8204a2e32f4463822d049f420ed98dd8",
+      "copied_sha256": "8d137beba717a139facfdae74eee50de8204a2e32f4463822d049f420ed98dd8",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\hospital_internal_loads_使用说明.md",
+      "target": "hospital_internal_loads_使用说明.md",
+      "original_sha256": "781c164a44d1749bf5527f36ad95049740f1a86c06fd76bebe2809d9aaca4377",
+      "copied_sha256": "781c164a44d1749bf5527f36ad95049740f1a86c06fd76bebe2809d9aaca4377",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016.epw",
+      "target": "WeatherRoom/CHN_ZJ_Hangzhou.584570_2016.epw",
+      "original_sha256": "ad291c8e522f20eff87ed314b65b930c2ddb0669125a98b4f4cdeb2760ffff1a",
+      "copied_sha256": "ad291c8e522f20eff87ed314b65b930c2ddb0669125a98b4f4cdeb2760ffff1a",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016.mos",
+      "target": "WeatherRoom/CHN_ZJ_Hangzhou.584570_2016.mos",
+      "original_sha256": "1e2c12bf8061637afc6a3129232db5740e17d62c5ca1988f39b0e8e55bb6612f",
+      "copied_sha256": "1e2c12bf8061637afc6a3129232db5740e17d62c5ca1988f39b0e8e55bb6612f",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016_era5_raw.json",
+      "target": "WeatherRoom/CHN_ZJ_Hangzhou.584570_2016_era5_raw.json",
+      "original_sha256": "9e31475408ff0f584e8ae72b48529d039a4411fc0639f1083888caeb2f119962",
+      "copied_sha256": "9e31475408ff0f584e8ae72b48529d039a4411fc0639f1083888caeb2f119962",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016_hourly_checks.csv",
+      "target": "WeatherRoom/CHN_ZJ_Hangzhou.584570_2016_hourly_checks.csv",
+      "original_sha256": "37d9efdfeb70481417e8d0bf03bdce8f05a26919adea20487872615700e3061a",
+      "copied_sha256": "37d9efdfeb70481417e8d0bf03bdce8f05a26919adea20487872615700e3061a",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016_source.json",
+      "target": "WeatherRoom/CHN_ZJ_Hangzhou.584570_2016_source.json",
+      "original_sha256": "1dc7e60dc9110ab078a35076a666378e7b1bb20fd9dfdd56a79db538f40213fe",
+      "copied_sha256": "1dc7e60dc9110ab078a35076a666378e7b1bb20fd9dfdd56a79db538f40213fe",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016_validation.json",
+      "target": "WeatherRoom/CHN_ZJ_Hangzhou.584570_2016_validation.json",
+      "original_sha256": "ef8ad6c7873d8cf6689f7a4785f92f7c0c926ee44a7f7c30d307d7642dc7615f",
+      "copied_sha256": "ef8ad6c7873d8cf6689f7a4785f92f7c0c926ee44a7f7c30d307d7642dc7615f",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\WeatherRoom\\杭州2016气象自动化说明.md",
+      "target": "docs/杭州2016气象自动化说明_历史.md",
+      "original_sha256": "22601b55e20c1ce13ee65262917488333b0a59cf8b72064666e8b99bd5dfbf00",
+      "copied_sha256": "22601b55e20c1ce13ee65262917488333b0a59cf8b72064666e8b99bd5dfbf00",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\Model3_ThreeChillersPumps_PID.mo",
+      "target": "Model3_ThreeChillersPumps_PID.mo",
+      "original_sha256": "773fd1e83a28951f8fce961d6a80fdad05b3a2dce6541f09aea850ba05939e25",
+      "copied_sha256": "346b1e6b7203ab83435b204e257576a222eccc352a73006035e2e557f405fc6f",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\MWORKSstudy\\cosim_fmu\\standard_interface\\Model3_ThreeChillersPumps_PID.fmu",
+      "target": "fmu_archive/Model3_ThreeChillersPumps_PID.original.fmu",
+      "original_sha256": "4f25d8c0fa75d9d765210bedfebd86fff633ce02581cddcac6c745b7725b554e",
+      "copied_sha256": "4f25d8c0fa75d9d765210bedfebd86fff633ce02581cddcac6c745b7725b554e",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CH1_Linear.npy",
+      "target": "numerical_experiment/chilled_water_optimization/param/CH1_Linear.npy",
+      "original_sha256": "005a1a1dd4524ad92e2269fc0a15850b90effe70eebafe55e6b880c583bd47b4",
+      "copied_sha256": "005a1a1dd4524ad92e2269fc0a15850b90effe70eebafe55e6b880c583bd47b4",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CH2_Linear.npy",
+      "target": "numerical_experiment/chilled_water_optimization/param/CH2_Linear.npy",
+      "original_sha256": "8c10bd080658bccb6052ec0f26d70233262e6898ff3f4d3d3a7fc341fd7eab9d",
+      "copied_sha256": "8c10bd080658bccb6052ec0f26d70233262e6898ff3f4d3d3a7fc341fd7eab9d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP2.pkl",
+      "target": "numerical_experiment/chilled_water_optimization/param/CHP2.pkl",
+      "original_sha256": "47060a06bba544981bb8ec9fba8b297ff91e6d9ab98b012c34c57061ffa663b2",
+      "copied_sha256": "47060a06bba544981bb8ec9fba8b297ff91e6d9ab98b012c34c57061ffa663b2",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP2_Linear.npy",
+      "target": "numerical_experiment/chilled_water_optimization/param/CHP2_Linear.npy",
+      "original_sha256": "c68dda9c95b62244421dbb9c5e1279db8638732b6effcb94dc9f13f0de169c74",
+      "copied_sha256": "c68dda9c95b62244421dbb9c5e1279db8638732b6effcb94dc9f13f0de169c74",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP3.pkl",
+      "target": "numerical_experiment/chilled_water_optimization/param/CHP3.pkl",
+      "original_sha256": "f9d514e322ee4d56cabc2cb287f86b85f92c430b70f040dff8a355347f6301fe",
+      "copied_sha256": "f9d514e322ee4d56cabc2cb287f86b85f92c430b70f040dff8a355347f6301fe",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP3_Linear.npy",
+      "target": "numerical_experiment/chilled_water_optimization/param/CHP3_Linear.npy",
+      "original_sha256": "abe76fae0cae2b1d5b3573a1dce1028176e0e4d151e4726435e2f878bc585e40",
+      "copied_sha256": "abe76fae0cae2b1d5b3573a1dce1028176e0e4d151e4726435e2f878bc585e40",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP_V2_2.pkl",
+      "target": "numerical_experiment/chilled_water_optimization/param/CHP_V2_2.pkl",
+      "original_sha256": "1f8f3fba5ba52bc699308a5378309c2238235e8ef7c21b5537a4b5de76079b43",
+      "copied_sha256": "1f8f3fba5ba52bc699308a5378309c2238235e8ef7c21b5537a4b5de76079b43",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP_V2_3.pkl",
+      "target": "numerical_experiment/chilled_water_optimization/param/CHP_V2_3.pkl",
+      "original_sha256": "ed696fd2f9c64bc28e41ae032fa058a4307aaa470baa46ad6a77f9a3a0d18932",
+      "copied_sha256": "ed696fd2f9c64bc28e41ae032fa058a4307aaa470baa46ad6a77f9a3a0d18932",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CH_Params_1",
+      "target": "numerical_experiment/chilled_water_optimization/param/CH_Params_1",
+      "original_sha256": "6517de21032f1bcf156c6cdc7816dc76cca2eefd7d46a5066be0af57aeedf6e8",
+      "copied_sha256": "6517de21032f1bcf156c6cdc7816dc76cca2eefd7d46a5066be0af57aeedf6e8",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CH_Params_2",
+      "target": "numerical_experiment/chilled_water_optimization/param/CH_Params_2",
+      "original_sha256": "f6ef3da71037153411e9eb2edb64a82eb9b41c71a53a37170cbd980c4ec91fcb",
+      "copied_sha256": "f6ef3da71037153411e9eb2edb64a82eb9b41c71a53a37170cbd980c4ec91fcb",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\ADA_CL.pickle",
+      "target": "cooling_load_pred/model/ADA_CL.pickle",
+      "original_sha256": "01b991d3d0203865c6d8542d34a5d9682ed5d9fb597ca86bbf0bd8f62f4a492c",
+      "copied_sha256": "01b991d3d0203865c6d8542d34a5d9682ed5d9fb597ca86bbf0bd8f62f4a492c",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\ADA_T.pickle",
+      "target": "cooling_load_pred/model/ADA_T.pickle",
+      "original_sha256": "c3e253d31b7c6b348afedaf84ee9c9079954093ff164b3f94d74cb0e7c58a623",
+      "copied_sha256": "c3e253d31b7c6b348afedaf84ee9c9079954093ff164b3f94d74cb0e7c58a623",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\GRU_CL.pkl",
+      "target": "cooling_load_pred/model/GRU_CL.pkl",
+      "original_sha256": "b635b16d97fcc835eef6cb951434a0cb40cc03a587288e6ef7c15201a9818f21",
+      "copied_sha256": "b635b16d97fcc835eef6cb951434a0cb40cc03a587288e6ef7c15201a9818f21",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\GRU_T.pkl",
+      "target": "cooling_load_pred/model/GRU_T.pkl",
+      "original_sha256": "c9b9b1ec7f3e5c9248832d96caf8fc904f1f3e1bb01979ad3964041b0f979c66",
+      "copied_sha256": "c9b9b1ec7f3e5c9248832d96caf8fc904f1f3e1bb01979ad3964041b0f979c66",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\LSTM_CL.pkl",
+      "target": "cooling_load_pred/model/LSTM_CL.pkl",
+      "original_sha256": "fe06bc027d418a497f090356fd0443a498e8baf715221158822db8717ff29ddd",
+      "copied_sha256": "fe06bc027d418a497f090356fd0443a498e8baf715221158822db8717ff29ddd",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\LSTM_T.pkl",
+      "target": "cooling_load_pred/model/LSTM_T.pkl",
+      "original_sha256": "6316972b543fb025fbcd68cd5fab4e9f05a37f83945831f97c95f0d4549f1dee",
+      "copied_sha256": "6316972b543fb025fbcd68cd5fab4e9f05a37f83945831f97c95f0d4549f1dee",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\param_config.txt",
+      "target": "cooling_load_pred/model/param_config.txt",
+      "original_sha256": "0241ed41062774bea43fe99ed6cdfbddd7f7b0bbf905090328c6fc569403f796",
+      "copied_sha256": "0241ed41062774bea43fe99ed6cdfbddd7f7b0bbf905090328c6fc569403f796",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\XGB_CL.pickle",
+      "target": "cooling_load_pred/model/XGB_CL.pickle",
+      "original_sha256": "f04ec7a28b50d9da3569fada7ba4442881a739b8011d32802204479ca3777544",
+      "copied_sha256": "f04ec7a28b50d9da3569fada7ba4442881a739b8011d32802204479ca3777544",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\model\\XGB_T.pickle",
+      "target": "cooling_load_pred/model/XGB_T.pickle",
+      "original_sha256": "cedf9d5d908fe82c6dc921df23c8e82223ab2ebd74cbf8b1fe8c2f7f91fe78d0",
+      "copied_sha256": "cedf9d5d908fe82c6dc921df23c8e82223ab2ebd74cbf8b1fe8c2f7f91fe78d0",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\x_norm_scalar_cl_ens.pkl",
+      "target": "cooling_load_pred/scalar/x_norm_scalar_cl_ens.pkl",
+      "original_sha256": "0b09e7eec3a4953420df4162b644f8b4d34512730988656bc7479ea4aa084575",
+      "copied_sha256": "0b09e7eec3a4953420df4162b644f8b4d34512730988656bc7479ea4aa084575",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\x_norm_scalar_cl_rnn.pkl",
+      "target": "cooling_load_pred/scalar/x_norm_scalar_cl_rnn.pkl",
+      "original_sha256": "ad7e7ae6f0702e405764db0adc7f2c010c868332667320652e31683daecde6e3",
+      "copied_sha256": "ad7e7ae6f0702e405764db0adc7f2c010c868332667320652e31683daecde6e3",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\x_norm_scalar_t_ens.pkl",
+      "target": "cooling_load_pred/scalar/x_norm_scalar_t_ens.pkl",
+      "original_sha256": "69706199acb5fb64b3d582ce03da3b5b913c5fb94d04916b77abac51b53708cb",
+      "copied_sha256": "69706199acb5fb64b3d582ce03da3b5b913c5fb94d04916b77abac51b53708cb",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\x_norm_scalar_t_rnn.pkl",
+      "target": "cooling_load_pred/scalar/x_norm_scalar_t_rnn.pkl",
+      "original_sha256": "94bb9a5cab31967ead62161cf6031c42717c14eafd61052e49dc009ac8598f40",
+      "copied_sha256": "94bb9a5cab31967ead62161cf6031c42717c14eafd61052e49dc009ac8598f40",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\y_norm_scalar_cl_ens.pkl",
+      "target": "cooling_load_pred/scalar/y_norm_scalar_cl_ens.pkl",
+      "original_sha256": "ab0b90d41e3036be0eacfdcee7bc26828fcbfaff81129a8f4133190e3a108f83",
+      "copied_sha256": "ab0b90d41e3036be0eacfdcee7bc26828fcbfaff81129a8f4133190e3a108f83",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\y_norm_scalar_cl_rnn.pkl",
+      "target": "cooling_load_pred/scalar/y_norm_scalar_cl_rnn.pkl",
+      "original_sha256": "3980b43713ec94e1d376883011625597f81dcd16656761abed000e48d26d3151",
+      "copied_sha256": "3980b43713ec94e1d376883011625597f81dcd16656761abed000e48d26d3151",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\y_norm_scalar_t_ens.pkl",
+      "target": "cooling_load_pred/scalar/y_norm_scalar_t_ens.pkl",
+      "original_sha256": "2d346d73bdad8b88e3c83265162ad6f60413a41fa3c71868c9a4825ad4eb698a",
+      "copied_sha256": "2d346d73bdad8b88e3c83265162ad6f60413a41fa3c71868c9a4825ad4eb698a",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\cooling_load_pred\\scalar\\y_norm_scalar_t_rnn.pkl",
+      "target": "cooling_load_pred/scalar/y_norm_scalar_t_rnn.pkl",
+      "original_sha256": "a6b990534551c156ab83a038ff86d3ef969a25fc72a223bcf52bc1efc0b14eeb",
+      "copied_sha256": "a6b990534551c156ab83a038ff86d3ef969a25fc72a223bcf52bc1efc0b14eeb",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\case study.xlsx",
+      "target": "data/荣军医院/case study.xlsx",
+      "original_sha256": "798bd6fb79684c74c96e8067d027d6f0903c49cbe758cb3755889152b1919d54",
+      "copied_sha256": "798bd6fb79684c74c96e8067d027d6f0903c49cbe758cb3755889152b1919d54",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\case study.csv",
+      "target": "data/荣军医院/case study.csv",
+      "original_sha256": "546f3130beefbb41d6e11c3cf42915e3fc29b1947ab48db0e9bee19884feff7d",
+      "copied_sha256": "546f3130beefbb41d6e11c3cf42915e3fc29b1947ab48db0e9bee19884feff7d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\rongjun_cooling_data.csv",
+      "target": "data/荣军医院/rongjun_cooling_data.csv",
+      "original_sha256": "cbc92cac6f29cb48ac716d8792d569b768919bf92c8860f45cca81c51a31b7f7",
+      "copied_sha256": "cbc92cac6f29cb48ac716d8792d569b768919bf92c8860f45cca81c51a31b7f7",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\rongjun_cooling_data.xlsx",
+      "target": "data/荣军医院/rongjun_cooling_data.xlsx",
+      "original_sha256": "42875898f128eca9e1867e2168ac56bca3eea1b699899ee5ea6066f980d26ae1",
+      "copied_sha256": "42875898f128eca9e1867e2168ac56bca3eea1b699899ee5ea6066f980d26ae1",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\Chiller.xlsx",
+      "target": "data/荣军医院/Chiller.xlsx",
+      "original_sha256": "9c002dc94a8fb768dc19ce406da8521f1ab2497276e10bea2d52974e75165391",
+      "copied_sha256": "9c002dc94a8fb768dc19ce406da8521f1ab2497276e10bea2d52974e75165391",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\广东省_2026-03-08.csv",
+      "target": "data/荣军医院/广东省_2026-03-08.csv",
+      "original_sha256": "b1340d43519d683e06e171b5223eeda2d520e2df6fb11c16b2629cb8140a0cfa",
+      "copied_sha256": "b1340d43519d683e06e171b5223eeda2d520e2df6fb11c16b2629cb8140a0cfa",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\广东省_2026-03-09.csv",
+      "target": "data/荣军医院/广东省_2026-03-09.csv",
+      "original_sha256": "f742c5a34bfe5eb508dfb3d84f02f01380f8034ba6f65fd0c38ad63e912d8a3a",
+      "copied_sha256": "f742c5a34bfe5eb508dfb3d84f02f01380f8034ba6f65fd0c38ad63e912d8a3a",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\广东省_2026-03-10.csv",
+      "target": "data/荣军医院/广东省_2026-03-10.csv",
+      "original_sha256": "dab9d88b6c1140435c1ab81aab9d6ea3fe63edf2c9a002becf456434d0de2988",
+      "copied_sha256": "dab9d88b6c1140435c1ab81aab9d6ea3fe63edf2c9a002becf456434d0de2988",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\广东省_2026-03-11.csv",
+      "target": "data/荣军医院/广东省_2026-03-11.csv",
+      "original_sha256": "27f16028b55434baa3c69914948da099107784a6937544399f1925c9b4c53c86",
+      "copied_sha256": "27f16028b55434baa3c69914948da099107784a6937544399f1925c9b4c53c86",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\广东省_2026-03-12.csv",
+      "target": "data/荣军医院/广东省_2026-03-12.csv",
+      "original_sha256": "f366a9cbd13c244174b0d266f127ea594df520f75589b284a339af1469fcd6b0",
+      "copied_sha256": "f366a9cbd13c244174b0d266f127ea594df520f75589b284a339af1469fcd6b0",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\广东省_2026-03-13.csv",
+      "target": "data/荣军医院/广东省_2026-03-13.csv",
+      "original_sha256": "ab93622892842d6a0c3ded2f95bb6c07320e90583c4337b87bd803f8e9f9a927",
+      "copied_sha256": "ab93622892842d6a0c3ded2f95bb6c07320e90583c4337b87bd803f8e9f9a927",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\data\\荣军医院\\广东省_2026-03-14.csv",
+      "target": "data/荣军医院/广东省_2026-03-14.csv",
+      "original_sha256": "c944cad0c49cfb57672b113edaf0d452a437f39765119b0ddb4e29661588fcbc",
+      "copied_sha256": "c944cad0c49cfb57672b113edaf0d452a437f39765119b0ddb4e29661588fcbc",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\1#2#系统能效报表.csv",
+      "target": "data/raw_hospital/20160801_0806/1#2#系统能效报表.csv",
+      "original_sha256": "75751f788f0325bed715461abb85b0905b321faa2af3810e1e5dc1742af9e284",
+      "copied_sha256": "75751f788f0325bed715461abb85b0905b321faa2af3810e1e5dc1742af9e284",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\1#系统运行参数记录表.csv",
+      "target": "data/raw_hospital/20160801_0806/1#系统运行参数记录表.csv",
+      "original_sha256": "ef1616c7e51608bdeefbad1f7622b405991e3aa09d657aa5db38b8cf017c55c1",
+      "copied_sha256": "ef1616c7e51608bdeefbad1f7622b405991e3aa09d657aa5db38b8cf017c55c1",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\2#系统运行参数记录表.csv",
+      "target": "data/raw_hospital/20160801_0806/2#系统运行参数记录表.csv",
+      "original_sha256": "fe76db403f4162f0c9d02d96e4925e7f8662106019fa04a7c7c3791fe8ac29ca",
+      "copied_sha256": "fe76db403f4162f0c9d02d96e4925e7f8662106019fa04a7c7c3791fe8ac29ca",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\3#系统能效报表.csv",
+      "target": "data/raw_hospital/20160801_0806/3#系统能效报表.csv",
+      "original_sha256": "58f5476da038858cc9434768f32b1955bef457792209b44a2c67936f7765931d",
+      "copied_sha256": "58f5476da038858cc9434768f32b1955bef457792209b44a2c67936f7765931d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\3#系统运行参数记录表.csv",
+      "target": "data/raw_hospital/20160801_0806/3#系统运行参数记录表.csv",
+      "original_sha256": "964983e6dfe5b3ed251c29a65db91596f3a8fa6ba7c3e3007485082ae0929f20",
+      "copied_sha256": "964983e6dfe5b3ed251c29a65db91596f3a8fa6ba7c3e3007485082ae0929f20",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\8.1-8.6热表瞬时流量与供回水温度.csv",
+      "target": "data/raw_hospital/20160801_0806/8.1-8.6热表瞬时流量与供回水温度.csv",
+      "original_sha256": "7faec6dfade570f27882b27c5358f0cb62c968f6baf13dfec64ae37d9926be33",
+      "copied_sha256": "7faec6dfade570f27882b27c5358f0cb62c968f6baf13dfec64ae37d9926be33",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\8.1-8.6空调系统压差.csv",
+      "target": "data/raw_hospital/20160801_0806/8.1-8.6空调系统压差.csv",
+      "original_sha256": "1f4b2b8c50e88f0cd46bd166fda1a0c07f68fb72f93a3ca2fce40b5485979ece",
+      "copied_sha256": "1f4b2b8c50e88f0cd46bd166fda1a0c07f68fb72f93a3ca2fce40b5485979ece",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\室外温湿度.csv",
+      "target": "data/raw_hospital/20160801_0806/室外温湿度.csv",
+      "original_sha256": "9dd4c9a2ebf83cea3c9b99ae474580af86b9d703e28c85bf8307821ca2dcd45f",
+      "copied_sha256": "9dd4c9a2ebf83cea3c9b99ae474580af86b9d703e28c85bf8307821ca2dcd45f",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\报警管理.csv",
+      "target": "data/raw_hospital/20160801_0806/报警管理.csv",
+      "original_sha256": "f0dc14643ebc0cdcdae6852357f7cfc22fea7936043029239dca8437154d672b",
+      "copied_sha256": "f0dc14643ebc0cdcdae6852357f7cfc22fea7936043029239dca8437154d672b",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\操作记录.csv",
+      "target": "data/raw_hospital/20160801_0806/操作记录.csv",
+      "original_sha256": "a0b2ec7dc5c55043b5c907001748d4ef07a847b2803aec4aea0e87b885b2f040",
+      "copied_sha256": "a0b2ec7dc5c55043b5c907001748d4ef07a847b2803aec4aea0e87b885b2f040",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\空调系统水温记录1.csv",
+      "target": "data/raw_hospital/20160801_0806/空调系统水温记录1.csv",
+      "original_sha256": "459de94d1e7ce91d726c8c3460a0bbe73f35cb77d76fa6fa21fe98fcfa3e22ba",
+      "copied_sha256": "459de94d1e7ce91d726c8c3460a0bbe73f35cb77d76fa6fa21fe98fcfa3e22ba",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\空调系统水温记录2.csv",
+      "target": "data/raw_hospital/20160801_0806/空调系统水温记录2.csv",
+      "original_sha256": "c662d7203afbd9ac49868fe4c0b6eec9cb08285a43e331f4805f1bd59d9abb59",
+      "copied_sha256": "c662d7203afbd9ac49868fe4c0b6eec9cb08285a43e331f4805f1bd59d9abb59",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\空调系统水温记录3.csv",
+      "target": "data/raw_hospital/20160801_0806/空调系统水温记录3.csv",
+      "original_sha256": "e9c31da0ec5e3299436ecdaedd2acf53b53709bc64f040101bc7862bb19d76ff",
+      "copied_sha256": "e9c31da0ec5e3299436ecdaedd2acf53b53709bc64f040101bc7862bb19d76ff",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\空调系统设备单相电流.csv",
+      "target": "data/raw_hospital/20160801_0806/空调系统设备单相电流.csv",
+      "original_sha256": "0e61dc0fd22b3b0892fcb4bdcb7c26a16c870c4132883ddf1f18a07d13de125a",
+      "copied_sha256": "0e61dc0fd22b3b0892fcb4bdcb7c26a16c870c4132883ddf1f18a07d13de125a",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\空调系统设备有功功率.csv",
+      "target": "data/raw_hospital/20160801_0806/空调系统设备有功功率.csv",
+      "original_sha256": "816b923feb51f1825f117b5c339ed76733ab2d3d4211251fc75be5bdb67ea461",
+      "copied_sha256": "816b923feb51f1825f117b5c339ed76733ab2d3d4211251fc75be5bdb67ea461",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\空调系统设备有功总电能.csv",
+      "target": "data/raw_hospital/20160801_0806/空调系统设备有功总电能.csv",
+      "original_sha256": "c4c2237e9e19ce3e092806a82c420082c353f774b3559c50ea3b93dc0716b5c4",
+      "copied_sha256": "c4c2237e9e19ce3e092806a82c420082c353f774b3559c50ea3b93dc0716b5c4",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\空调系统设备运行频率.csv",
+      "target": "data/raw_hospital/20160801_0806/空调系统设备运行频率.csv",
+      "original_sha256": "a23a391d6cc127c1579ad6cb4ff60e32fe7502a9467494131c1a39eb43bcd0e7",
+      "copied_sha256": "a23a391d6cc127c1579ad6cb4ff60e32fe7502a9467494131c1a39eb43bcd0e7",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\数据\\数据导出8.1-8.6\\系统总能效.csv",
+      "target": "data/raw_hospital/20160801_0806/系统总能效.csv",
+      "original_sha256": "5de7590d06a3535d10976bea2248e1ad38de98d21c4b7c7adccdac1ce5ba57d1",
+      "copied_sha256": "5de7590d06a3535d10976bea2248e1ad38de98d21c4b7c7adccdac1ce5ba57d1",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\hospital_tes_audit_20261108\\source_inventory.json",
+      "target": "docs/data_audit_20261108/source_inventory.json",
+      "original_sha256": "4b58c116cf01c94160dd46fcf3185c221a726956a196d51451c7dbc5e90da861",
+      "copied_sha256": "4b58c116cf01c94160dd46fcf3185c221a726956a196d51451c7dbc5e90da861",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\hospital_tes_audit_20261108\\analysis_results.json",
+      "target": "docs/data_audit_20261108/analysis_results.json",
+      "original_sha256": "67121328de5c09059f5bd9c33336a3bb4886b63ac2f568fd230808f226265ebd",
+      "copied_sha256": "67121328de5c09059f5bd9c33336a3bb4886b63ac2f568fd230808f226265ebd",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\hospital_tes_audit_20261108\\荣军医院冰蓄冷数据核查与计算.md",
+      "target": "docs/data_audit_20261108/荣军医院冰蓄冷数据核查与计算.md",
+      "original_sha256": "d900c242bc63e4c47040be9434acedf4a7fe58b462fe52c4bdd61a4d27c50acd",
+      "copied_sha256": "d900c242bc63e4c47040be9434acedf4a7fe58b462fe52c4bdd61a4d27c50acd",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\rongjun_source_audit_20261113\\荣军资料可用文件与内扰数据核查.md",
+      "target": "docs/data_audit_20261113/荣军资料可用文件与内扰数据核查.md",
+      "original_sha256": "622e2a842d4b6732b69b935c4e8b18ca56461a8fe873f83eb8253bc2aa549f19",
+      "copied_sha256": "622e2a842d4b6732b69b935c4e8b18ca56461a8fe873f83eb8253bc2aa549f19",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\rongjun_source_audit_20261113\\可用文件清单.csv",
+      "target": "docs/data_audit_20261113/可用文件清单.csv",
+      "original_sha256": "464e8cc988177198c45bc6dc12fa47dc0a506ca9fbd87cb964c48cb3032e2e30",
+      "copied_sha256": "464e8cc988177198c45bc6dc12fa47dc0a506ca9fbd87cb964c48cb3032e2e30",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\合同+技术文件\\浙江省荣军医院中央空调系统改造项目简介.doc",
+      "target": "docs/hospital_reference/浙江省荣军医院中央空调系统改造项目简介.doc",
+      "original_sha256": "059f2547d60345ea6ea64b5f3ac001aaa805be3d2cdc96545abb98b8ef8cea5f",
+      "copied_sha256": "059f2547d60345ea6ea64b5f3ac001aaa805be3d2cdc96545abb98b8ef8cea5f",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\科研数据\\资料\\荣军\\合同+技术文件\\浙江省荣军医院中央空调机房智能化节能设备和空调改造工程设备采购项目验收报告.docx",
+      "target": "docs/hospital_reference/浙江省荣军医院中央空调机房智能化节能设备和空调改造工程设备采购项目验收报告.docx",
+      "original_sha256": "f1c20c021bb779890bf866a61990ea2b47255ef95d19d0eea7e2496952a3c466",
+      "copied_sha256": "f1c20c021bb779890bf866a61990ea2b47255ef95d19d0eea7e2496952a3c466",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\冷站FMI协同仿真实验及MPC闭环评估报告.html",
+      "target": "experiment_20261116/冷站FMI协同仿真实验及MPC闭环评估报告.html",
+      "original_sha256": "b7c624c080934af81670f012a645c25b37090331b53bfeff2da20262e41db6b8",
+      "copied_sha256": "b7c624c080934af81670f012a645c25b37090331b53bfeff2da20262e41db6b8",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\README.md",
+      "target": "experiment_20261116/README.md",
+      "original_sha256": "3d8590918b73f5f560a3867600711a228b12b49fe61bd02ff3671c1074c8208d",
+      "copied_sha256": "3d8590918b73f5f560a3867600711a228b12b49fe61bd02ff3671c1074c8208d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\audit_results.json",
+      "target": "experiment_20261116/audit_results.json",
+      "original_sha256": "892fd1f3cc0f18fda09477d036375648a7307d527a2e46664213098eea80f7eb",
+      "copied_sha256": "892fd1f3cc0f18fda09477d036375648a7307d527a2e46664213098eea80f7eb",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\verification.json",
+      "target": "experiment_20261116/verification.json",
+      "original_sha256": "30e4aee6c140aae2d93a767a1d25ab01411b117fbba3546ab331d73c0e50697f",
+      "copied_sha256": "30e4aee6c140aae2d93a767a1d25ab01411b117fbba3546ab331d73c0e50697f",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\solver_repeat_audit.json",
+      "target": "experiment_20261116/solver_repeat_audit.json",
+      "original_sha256": "1fad5c102930370bc67e625f672ad9e9981275d1c67024ae2d8d75eddd0ed7fa",
+      "copied_sha256": "1fad5c102930370bc67e625f672ad9e9981275d1c67024ae2d8d75eddd0ed7fa",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\browser_qa.json",
+      "target": "experiment_20261116/browser_qa.json",
+      "original_sha256": "9af44c3ea6623813e7d153d7d2a2fe51426e02d702586ee5fc83da366ee94548",
+      "copied_sha256": "9af44c3ea6623813e7d153d7d2a2fe51426e02d702586ee5fc83da366ee94548",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\input_probe.json",
+      "target": "experiment_20261116/input_probe.json",
+      "original_sha256": "c7113e42db43ee2df36b890d0695ba103b550a3a2eb138fb57fa7e71e8319226",
+      "copied_sha256": "c7113e42db43ee2df36b890d0695ba103b550a3a2eb138fb57fa7e71e8319226",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\execution.log",
+      "target": "experiment_20261116/execution.log",
+      "original_sha256": "bf554add409d29eeccf6ebd057aaacb9936dfc7a60e8daf6ef68f0ce63c3fab5",
+      "copied_sha256": "bf554add409d29eeccf6ebd057aaacb9936dfc7a60e8daf6ef68f0ce63c3fab5",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\chart.umd.js",
+      "target": "experiment_20261116/chart.umd.js",
+      "original_sha256": "81ffafe13c37e1b25793b020d446f4d9739b949dadb7f9f79d709a0cad781c2f",
+      "copied_sha256": "81ffafe13c37e1b25793b020d446f4d9739b949dadb7f9f79d709a0cad781c2f",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\verify_experiment.py",
+      "target": "experiment_20261116/verify_experiment.py",
+      "original_sha256": "f4f7e5859fcfd0995628f6438af166102ac19687ceb38faf7be4bf8c5e83660b",
+      "copied_sha256": "99de7ae0b6d5dc9b9719951d163dc30b1f46b923bf8fe11931fdc34706fb284a",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\browser_qa.py",
+      "target": "experiment_20261116/browser_qa.py",
+      "original_sha256": "695ea1251faf73d58804ad7ca08a678a3222e4679181b54250dbc23e104c0585",
+      "copied_sha256": "695ea1251faf73d58804ad7ca08a678a3222e4679181b54250dbc23e104c0585",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\test_pipeline_boundaries.py",
+      "target": "experiment_20261116/test_pipeline_boundaries.py",
+      "original_sha256": "65964ef5513996f99944e668ccb823efad7b9e6efd09df55eb4092ebc91fb32a",
+      "copied_sha256": "a1d42bfc1310d4ad6cccffc312dee517b85094f6b608086feab5dc752f660c21",
+      "changed_for_relocation": true
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\enumerate\\decisions.jsonl",
+      "target": "experiment_20261116/enumerate/decisions.jsonl",
+      "original_sha256": "95c55c7ba1c36bb446497ba471a7ca50c5a15c5ccdbcc34c3007743682abc8bf",
+      "copied_sha256": "95c55c7ba1c36bb446497ba471a7ca50c5a15c5ccdbcc34c3007743682abc8bf",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\enumerate\\initial.json",
+      "target": "experiment_20261116/enumerate/initial.json",
+      "original_sha256": "7dacac5e758e5790297413bf84e30f5aa6c44250b2b762584675d7ad76f2de92",
+      "copied_sha256": "7dacac5e758e5790297413bf84e30f5aa6c44250b2b762584675d7ad76f2de92",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\enumerate\\results.csv",
+      "target": "experiment_20261116/enumerate/results.csv",
+      "original_sha256": "b4aa004364b843906fa0bb46a89f71cbe0af2cead34b0fae3c7bdfeb0f67a649",
+      "copied_sha256": "b4aa004364b843906fa0bb46a89f71cbe0af2cead34b0fae3c7bdfeb0f67a649",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\enumerate\\status.json",
+      "target": "experiment_20261116/enumerate/status.json",
+      "original_sha256": "3af19a6be7ceeac80392cf1dda393f4b699f7fb97932f885df3891cbc07c3683",
+      "copied_sha256": "3af19a6be7ceeac80392cf1dda393f4b699f7fb97932f885df3891cbc07c3683",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\baseline\\decisions.jsonl",
+      "target": "experiment_20261116/baseline/decisions.jsonl",
+      "original_sha256": "1377befa3af1641bf45997ca2ae34762e231fb9bea0a3ea5551eae4d9c53c802",
+      "copied_sha256": "1377befa3af1641bf45997ca2ae34762e231fb9bea0a3ea5551eae4d9c53c802",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\baseline\\initial.json",
+      "target": "experiment_20261116/baseline/initial.json",
+      "original_sha256": "7dacac5e758e5790297413bf84e30f5aa6c44250b2b762584675d7ad76f2de92",
+      "copied_sha256": "7dacac5e758e5790297413bf84e30f5aa6c44250b2b762584675d7ad76f2de92",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\baseline\\results.csv",
+      "target": "experiment_20261116/baseline/results.csv",
+      "original_sha256": "2106384fcc008a8c443fe4691dcf1e49ec9d18cfb95faceae05b3afc4a04b43f",
+      "copied_sha256": "2106384fcc008a8c443fe4691dcf1e49ec9d18cfb95faceae05b3afc4a04b43f",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\baseline\\status.json",
+      "target": "experiment_20261116/baseline/status.json",
+      "original_sha256": "cec2ad78b3a0dbde7a220510b0ef467c512bb3916a5fe10cdaf0fc8e0b327fa3",
+      "copied_sha256": "cec2ad78b3a0dbde7a220510b0ef467c512bb3916a5fe10cdaf0fc8e0b327fa3",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\inputs\\internal_gains_aligned.csv",
+      "target": "experiment_20261116/inputs/internal_gains_aligned.csv",
+      "original_sha256": "528e4599ae7bde4e187ab06ef3d8775c84b562e4ffa65e5d04b752bc7371bc05",
+      "copied_sha256": "528e4599ae7bde4e187ab06ef3d8775c84b562e4ffa65e5d04b752bc7371bc05",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\inputs\\price_proxy_replace_here.csv",
+      "target": "experiment_20261116/inputs/price_proxy_replace_here.csv",
+      "original_sha256": "75767d9ed645ca280c733b50a6e0aa0d2e6a92495eaf9c1fbd90331330dd4a11",
+      "copied_sha256": "75767d9ed645ca280c733b50a6e0aa0d2e6a92495eaf9c1fbd90331330dd4a11",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\export\\bridge_result.json",
+      "target": "experiment_20261116/export/bridge_result.json",
+      "original_sha256": "004510d7d925234a27a3dfaa857163e4e17527c83fafce1d772ae00e1a9c1706",
+      "copied_sha256": "004510d7d925234a27a3dfaa857163e4e17527c83fafce1d772ae00e1a9c1706",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261030\\冷站FMI协同仿真实验汇报.html",
+      "target": "experiment_20261030/冷站FMI协同仿真实验汇报.html",
+      "original_sha256": "7c055eac03d69c36740c213547a57c77abec4d47094818668d02a188d28690d9",
+      "copied_sha256": "7c055eac03d69c36740c213547a57c77abec4d47094818668d02a188d28690d9",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261030\\results\\analysis_metrics.json",
+      "target": "experiment_20261030/results/analysis_metrics.json",
+      "original_sha256": "ecd957fd7fd5fcb633524c0ff0ea8de1df438547e3c9a613688b00f4ecb72a3d",
+      "copied_sha256": "ecd957fd7fd5fcb633524c0ff0ea8de1df438547e3c9a613688b00f4ecb72a3d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\setup.cfg",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/setup.cfg",
+      "original_sha256": "a29823dd9fbb34b0b00c45fe5823d7c25a3133805e072cad4920cf76dee85bfa",
+      "copied_sha256": "a29823dd9fbb34b0b00c45fe5823d7c25a3133805e072cad4920cf76dee85bfa",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\setup.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/setup.py",
+      "original_sha256": "c0d7b21293f102ab64e157866fafdede828e3c59eacca54876b6139364d0ecc3",
+      "copied_sha256": "c0d7b21293f102ab64e157866fafdede828e3c59eacca54876b6139364d0ecc3",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks_sysplorer.egg-info\\dependency_links.txt",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks_sysplorer.egg-info/dependency_links.txt",
+      "original_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "copied_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks_sysplorer.egg-info\\entry_points.txt",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks_sysplorer.egg-info/entry_points.txt",
+      "original_sha256": "dc5a0e400b1ff5dd46c6b09d3f6d04209d9ca7c2f14c50992c6d6ffed5b5874a",
+      "copied_sha256": "dc5a0e400b1ff5dd46c6b09d3f6d04209d9ca7c2f14c50992c6d6ffed5b5874a",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks_sysplorer.egg-info\\requires.txt",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks_sysplorer.egg-info/requires.txt",
+      "original_sha256": "5d11dacb1dd74aefe91b9cf5c4ec42548e5546179d86025067f5db97fc9b5943",
+      "copied_sha256": "5d11dacb1dd74aefe91b9cf5c4ec42548e5546179d86025067f5db97fc9b5943",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks_sysplorer.egg-info\\SOURCES.txt",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks_sysplorer.egg-info/SOURCES.txt",
+      "original_sha256": "bd5fd797700003de1afd972e895d099fd3c752d29b5d9fd924bafe010d2b5001",
+      "copied_sha256": "bd5fd797700003de1afd972e895d099fd3c752d29b5d9fd924bafe010d2b5001",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks_sysplorer.egg-info\\top_level.txt",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks_sysplorer.egg-info/top_level.txt",
+      "original_sha256": "d2589602da4bb48c2c4c070ac5b376c72a027902bd654afc7fb3cb469e667cd5",
+      "copied_sha256": "d2589602da4bb48c2c4c070ac5b376c72a027902bd654afc7fb3cb469e667cd5",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\auto_generate_md_documents.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/auto_generate_md_documents.py",
+      "original_sha256": "9b1405597f9146efc42d9a5acf170eba6946c9a40e1f10339c3493b107761c1d",
+      "copied_sha256": "9b1405597f9146efc42d9a5acf170eba6946c9a40e1f10339c3493b107761c1d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\mw_class.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/mw_class.py",
+      "original_sha256": "dd0881ed670edf5771a1140f20e55a35e5cf75875e69f02f2051745d6e7e01dd",
+      "copied_sha256": "dd0881ed670edf5771a1140f20e55a35e5cf75875e69f02f2051745d6e7e01dd",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\start_sysplorer.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/start_sysplorer.py",
+      "original_sha256": "fb2920333dd37eb796cb9e9559a8c3acd438e84cba59bff0c396f42d28b263eb",
+      "copied_sha256": "fb2920333dd37eb796cb9e9559a8c3acd438e84cba59bff0c396f42d28b263eb",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\sysplorer_api.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/sysplorer_api.py",
+      "original_sha256": "c81f79c5f3abd1727345b63a3091abe2fb58bf770b3f9e0b78dff08e76440207",
+      "copied_sha256": "c81f79c5f3abd1727345b63a3091abe2fb58bf770b3f9e0b78dff08e76440207",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/__init__.py",
+      "original_sha256": "aecfec7286c47a4dfc34ac93f8f7401cee248c41bfdb62ea5200c938787dd113",
+      "copied_sha256": "aecfec7286c47a4dfc34ac93f8f7401cee248c41bfdb62ea5200c938787dd113",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptExp\\DesignOptExp.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptExp/DesignOptExp.py",
+      "original_sha256": "bcb0059c68d1997b4fc8f6245b8192ce9eae24bd2a8b13ba5e480bdcc55e313b",
+      "copied_sha256": "bcb0059c68d1997b4fc8f6245b8192ce9eae24bd2a8b13ba5e480bdcc55e313b",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptExp\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptExp/__init__.py",
+      "original_sha256": "d266144829f8ea0c297d7c26fdbdb35fc5887e644d54726bcdd005cb3c44c0b5",
+      "copied_sha256": "d266144829f8ea0c297d7c26fdbdb35fc5887e644d54726bcdd005cb3c44c0b5",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptMpe\\DesignOptMpe.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptMpe/DesignOptMpe.py",
+      "original_sha256": "3694a7cbc104ba3a67621d9ebf26a795f3935953720f7fb8176283f25d74c1fe",
+      "copied_sha256": "3694a7cbc104ba3a67621d9ebf26a795f3935953720f7fb8176283f25d74c1fe",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptMpe\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptMpe/__init__.py",
+      "original_sha256": "43f25d6347d2214e0c2dce1188b28b2375f518a6a9e9069638a8f65722576083",
+      "copied_sha256": "43f25d6347d2214e0c2dce1188b28b2375f518a6a9e9069638a8f65722576083",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptMro\\DesignOptMro.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptMro/DesignOptMro.py",
+      "original_sha256": "56370514a3479304322cbe135bcb4e291fb42bbea7235e9aa1192d7d7f0d0298",
+      "copied_sha256": "56370514a3479304322cbe135bcb4e291fb42bbea7235e9aa1192d7d7f0d0298",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptMro\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptMro/__init__.py",
+      "original_sha256": "526213c7f5ec7a60792597f2d033359ac4d1b3f15654e21e0ad271133fbf9063",
+      "copied_sha256": "526213c7f5ec7a60792597f2d033359ac4d1b3f15654e21e0ad271133fbf9063",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptPsa\\DesignOptPsa.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptPsa/DesignOptPsa.py",
+      "original_sha256": "a279484aaac0582cf61de9901c0b5c888e3a4dd4e9608ef01f786bc0b4b2e751",
+      "copied_sha256": "a279484aaac0582cf61de9901c0b5c888e3a4dd4e9608ef01f786bc0b4b2e751",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\DesignOptPsa\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/DesignOptPsa/__init__.py",
+      "original_sha256": "a217d4f214c7336ca7e488a957a70c374bd7698019f1745c164d791a43ab5702",
+      "copied_sha256": "a217d4f214c7336ca7e488a957a70c374bd7698019f1745c164d791a43ab5702",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\HILExport\\HILExport.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/HILExport/HILExport.py",
+      "original_sha256": "5131cf6df864f5baa97444df4c653dc3fafaa14471238f0696dbf99079dc011d",
+      "copied_sha256": "5131cf6df864f5baa97444df4c653dc3fafaa14471238f0696dbf99079dc011d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\HILExport\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/HILExport/__init__.py",
+      "original_sha256": "4e2d68a48bcb9447b37189c20fc15946dd124b4323833b3a6a50d9af764d4c84",
+      "copied_sha256": "4e2d68a48bcb9447b37189c20fc15946dd124b4323833b3a6a50d9af764d4c84",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\LinearEsitmate\\linear_esitmate.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/LinearEsitmate/linear_esitmate.py",
+      "original_sha256": "25f32bc6ab498ac083bbab213c3abfea4c6291c89f81fb4168e8e5744bff3199",
+      "copied_sha256": "25f32bc6ab498ac083bbab213c3abfea4c6291c89f81fb4168e8e5744bff3199",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\LinearEsitmate\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/LinearEsitmate/__init__.py",
+      "original_sha256": "4755382f6519f349187dd27861a823bb6f5271a97919906c77184c8a62341cf9",
+      "copied_sha256": "4755382f6519f349187dd27861a823bb6f5271a97919906c77184c8a62341cf9",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\MwAppOptions\\MwAppOptions.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/MwAppOptions/MwAppOptions.py",
+      "original_sha256": "5a8e81677db59cd3f868f6a671e3024a6b382a95897bf65761c9b040e8ab38d8",
+      "copied_sha256": "5a8e81677db59cd3f868f6a671e3024a6b382a95897bf65761c9b040e8ab38d8",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\MwAppOptions\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/MwAppOptions/__init__.py",
+      "original_sha256": "f0664d22e5cd8e4c34e4afe74f7d6e08240e3c8bce54ce8c918cd56159a37000",
+      "copied_sha256": "f0664d22e5cd8e4c34e4afe74f7d6e08240e3c8bce54ce8c918cd56159a37000",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\MwCmdWindow\\MwCmdWindow.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/MwCmdWindow/MwCmdWindow.py",
+      "original_sha256": "e1c09f9590ec38fa4bf6f56cc70910f9add1b32c456b63d351eab4fb0959d66b",
+      "copied_sha256": "e1c09f9590ec38fa4bf6f56cc70910f9add1b32c456b63d351eab4fb0959d66b",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\MwCmdWindow\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/MwCmdWindow/__init__.py",
+      "original_sha256": "c0538959f140f62c7d5ff1b0750eae595e80b09067b096f73a0fb43a9976721b",
+      "copied_sha256": "c0538959f140f62c7d5ff1b0750eae595e80b09067b096f73a0fb43a9976721b",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\TextViewPlugin\\text_view_plugin.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/TextViewPlugin/text_view_plugin.py",
+      "original_sha256": "c4332a2bf46fc7ecb6e1b18b9a87c060d22b597b26f99b481440b928ca492f99",
+      "copied_sha256": "c4332a2bf46fc7ecb6e1b18b9a87c060d22b597b26f99b481440b928ca492f99",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\TextViewPlugin\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/TextViewPlugin/__init__.py",
+      "original_sha256": "3c8556eeb83a95bdd9ec3fbefb236a9783c78d027c41e78e6d87d5feef6cfef7",
+      "copied_sha256": "3c8556eeb83a95bdd9ec3fbefb236a9783c78d027c41e78e6d87d5feef6cfef7",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\Utils\\decorator.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/Utils/decorator.py",
+      "original_sha256": "9c80ac4f0ce851f458279f229268a48996eff50ce55fbbc0d8412c53dde7b558",
+      "copied_sha256": "9c80ac4f0ce851f458279f229268a48996eff50ce55fbbc0d8412c53dde7b558",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\Utils\\mw_connect.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/Utils/mw_connect.py",
+      "original_sha256": "697d0e62edda6bd97e96b8b77fad43088331bd92a5149525c04cc3943b2a24d8",
+      "copied_sha256": "697d0e62edda6bd97e96b8b77fad43088331bd92a5149525c04cc3943b2a24d8",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\Utils\\os_utils.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/Utils/os_utils.py",
+      "original_sha256": "1c09599f58ec545a6e6f954aab344efb6ee3a62e0b6d88075655409cd85054c7",
+      "copied_sha256": "1c09599f58ec545a6e6f954aab344efb6ee3a62e0b6d88075655409cd85054c7",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\.sysplorer_api\\mworks_sysplorer-2.0.0\\mworks\\sysplorer\\Utils\\__init__.py",
+      "target": ".sysplorer_api/mworks_sysplorer-2.0.0/mworks/sysplorer/Utils/__init__.py",
+      "original_sha256": "54ffef661a73e0cf87a9cf2bc037a733f07780f4acbe4693c5e93c521710ac4d",
+      "copied_sha256": "54ffef661a73e0cf87a9cf2bc037a733f07780f4acbe4693c5e93c521710ac4d",
+      "changed_for_relocation": false
+    },
+    {
+      "source": "F:\\MWORKSstudy\\experiment_20261116\\chart.umd.js",
+      "target": "assets/chart.umd.js",
+      "original_sha256": "81ffafe13c37e1b25793b020d446f4d9739b949dadb7f9f79d709a0cad781c2f",
+      "copied_sha256": "81ffafe13c37e1b25793b020d446f4d9739b949dadb7f9f79d709a0cad781c2f",
+      "changed_for_relocation": false
+    }
+  ],
+  "source_mutated": false,
+  "no_deletions": true,
+  "bytes": 56723915,
+  "excluded": [
+    ".git",
+    ".idea",
+    "__pycache__",
+    "old virtualenvs",
+    "duplicate solver results",
+    "browser QA profiles",
+    "temporary extracted sources",
+    "duplicate old FMUs and backups"
+  ],
+  "external_dependencies": [
+    "Python packages in requirements.txt",
+    "MWORKS Sysplorer2025a + license (FMU export only)",
+    "Buildings13 (check/export only)"
+  ],
+  "FMU_status": "See outputs/fmu_export/export_result.json and outputs/smoke_test/test_result.json; original absolute-path FMU kept only as archive.",
+  "omitted_obsolete_demos": [],
+  "current_file_count": 210,
+  "current_bytes": 60767528
+}

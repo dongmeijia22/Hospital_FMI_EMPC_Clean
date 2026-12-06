@@ -1,0 +1,90 @@
+{
+  "type": "same measured initial state, same price forecast, same trained assets; two repeated solves",
+  "not_proved": [
+    "full trajectory repeatability",
+    "global convexity",
+    "superiority over PSO"
+  ],
+  "command_max_absolute_difference": {
+    "u_chi_on": 0.0,
+    "u_chi_TSet": 0.0,
+    "u_chp_speed": 0.0,
+    "u_S_ch": 0.0,
+    "u_S_dis": 0.0,
+    "u_TRoomSet": 0.0
+  },
+  "exact_repeat": true,
+  "objective_absolute_difference": 0.0,
+  "seconds": [
+    7.337988700004644,
+    8.579399800000829
+  ],
+  "commands": [
+    {
+      "u_chi_on": [
+        false,
+        true,
+        false
+      ],
+      "u_chi_TSet": [
+        279.110941853188,
+        279.110941853188,
+        279.110941853188
+      ],
+      "u_chp_speed": [
+        0.2,
+        0.41556033049473695,
+        0.2
+      ],
+      "u_S_ch": 7891.3717640475625,
+      "u_S_dis": 0,
+      "u_TRoomSet": 299.15
+    },
+    {
+      "u_chi_on": [
+        false,
+        true,
+        false
+      ],
+      "u_chi_TSet": [
+        279.110941853188,
+        279.110941853188,
+        279.110941853188
+      ],
+      "u_chp_speed": [
+        0.2,
+        0.41556033049473695,
+        0.2
+      ],
+      "u_S_ch": 7891.3717640475625,
+      "u_S_dis": 0,
+      "u_TRoomSet": 299.15
+    }
+  ],
+  "network_calls": {
+    "PICNN": 4464,
+    "FICNN": 4960
+  },
+  "trained_weight_files": [
+    {
+      "file": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP2.pkl",
+      "sha256": "47060a06bba544981bb8ec9fba8b297ff91e6d9ab98b012c34c57061ffa663b2"
+    },
+    {
+      "file": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CHP3.pkl",
+      "sha256": "f9d514e322ee4d56cabc2cb287f86b85f92c430b70f040dff8a355347f6301fe"
+    },
+    {
+      "file": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CH_Params_1",
+      "sha256": "6517de21032f1bcf156c6cdc7816dc76cca2eefd7d46a5066be0af57aeedf6e8"
+    },
+    {
+      "file": "F:\\myworkspace\\ICNN_based_optimization\\ICNN_based_optimization\\numerical_experiment\\chilled_water_optimization\\param\\CH_Params_2",
+      "sha256": "f6ef3da71037153411e9eb2edb64a82eb9b41c71a53a37170cbd980c4ec91fcb"
+    }
+  ],
+  "convex_weight_checks": {
+    "PICNN_Wzz_min": 0.0,
+    "FICNN_hidden_to_output_W_min": 0.0
+  }
+}

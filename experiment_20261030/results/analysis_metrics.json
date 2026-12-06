@@ -1,0 +1,226 @@
+{
+  "control_steps": 672,
+  "baseline_steps": 672,
+  "end_time_s": 17452800.0,
+  "grid_exact": true,
+  "state_samples": 10081,
+  "sample_seconds": 60.0,
+  "fmi_calls": 10080,
+  "fmi_status_counts": {
+    "0": 10080,
+    "1": 0
+  },
+  "wall_seconds": 218.29177179996623,
+  "soc": [
+    0.0501607142852425,
+    0.9500000000001348
+  ],
+  "initial_soc": 0.3,
+  "final_soc": 0.0501607142856665,
+  "baseline_final_soc": 0.3,
+  "room_c": [
+    20.93051274837819,
+    26.363537525714207
+  ],
+  "baseline_room_c": [
+    25.24182248808421,
+    26.103166422781385
+  ],
+  "room_above26_sample_minutes": 288,
+  "room_above26p5_sample_minutes": 0,
+  "room_below18_sample_minutes": 0,
+  "room_band_fraction": 0.9714285714285714,
+  "fan": [
+    0.15,
+    0.8000877903717464
+  ],
+  "valve": [
+    0.2774999999999999,
+    0.8300746218159845
+  ],
+  "fan_above045_minutes": 79,
+  "fan_above095_minutes": 0,
+  "supply_c": [
+    6.0,
+    7.0
+  ],
+  "return_c": [
+    6.454794533066888,
+    10.103256203450542
+  ],
+  "dp_kpa": [
+    42.25650338207866,
+    60.47803418952952
+  ],
+  "dp_180_within5pct_fraction": 0.0,
+  "supply_in6to7_fraction": 1.0,
+  "return_in9to13p5_fraction": 9.92063492063492e-05,
+  "charge_max_kw": 432.1596569585746,
+  "discharge_max_kw": 431.74285714488406,
+  "simultaneous_count": 0,
+  "charge_limit_violations": 0,
+  "discharge_limit_violations": 0,
+  "soc_below005_count": 0,
+  "soc_above1_count": 0,
+  "heat_residual_w": 7.12461769580841e-08,
+  "spill_kw": 219.96736437148527,
+  "finite_state_values": true,
+  "energy_kwh": 55407.62975462936,
+  "baseline_energy_kwh": 53965.4541588992,
+  "cost_cny": 39920.589838025204,
+  "baseline_cost_cny": 40566.923653970676,
+  "observed_peak_kw": 802.4361769665255,
+  "baseline_observed_peak_kw": 355.523270414257,
+  "interval_peak_kw": 449.42139863060186,
+  "baseline_interval_peak_kw": 355.4793063348389,
+  "electrical_methods": [
+    "FMU_integral"
+  ],
+  "step_wall_max_seconds": 39.878989599994384,
+  "solve_max_seconds": 0.001502800034359,
+  "energy_reduction_percent": -2.6724051862580867,
+  "cost_reduction_percent": 1.5932532164839364,
+  "observed_peak_reduction_kw": -446.9129065522685,
+  "power_sum_residual_w": 1.7462298274040222e-10,
+  "initial_to_final_storage_delta_kwh": 911.9133928573173,
+  "warnings_count": 2,
+  "tes_state_equation_max_error_j": 0.0184173583984375,
+  "tes_state_equation_max_error_kwh": 5.115932888454861e-09,
+  "unused_tes_cooling_kwh": 128.87761515375217,
+  "pump_at_max_fraction": 0.9985119047619048,
+  "matched_no_tes_energy_kwh": 56345.68004417294,
+  "matched_no_tes_cost_cny": 41325.38914317201,
+  "matched_tes_cost_difference_cny": 1404.7993051468075,
+  "matched_tes_cost_difference_percent": 3.3993613472818707,
+  "matched_no_tes_final_soc": 0.3,
+  "input_readback_max_errors": {
+    "u_chi_on[1]": 0.0,
+    "u_chi_on[2]": 0.0,
+    "u_chi_on[3]": 0.0,
+    "u_chi_TSet[1]": 0.0,
+    "u_chi_TSet[2]": 0.0,
+    "u_chi_TSet[3]": 0.0,
+    "u_chp_speed[1]": 0.0,
+    "u_chp_speed[2]": 0.0,
+    "u_chp_speed[3]": 0.0,
+    "u_S_ch": 0.0,
+    "u_S_dis": 0.0,
+    "u_TRoomSet": 0.0
+  },
+  "input_readback_mismatch_rows": 0,
+  "receiver_max_error_after_set": {
+    "chi1.on": 0.0,
+    "chi2.on": 0.0,
+    "chi3.on": 0.0,
+    "chi1.TSet": 0.0,
+    "chi2.TSet": 0.0,
+    "chi3.TSet": 0.0,
+    "mov_chp1.y": 0.0,
+    "mov_chp2.y": 0.0,
+    "mov_chp3.y": 0.0,
+    "pidRoom.u_s": 0.0
+  },
+  "receiver_max_error_after_step": {
+    "chi1.on": 0.0,
+    "chi2.on": 0.0,
+    "chi3.on": 0.0,
+    "chi1.TSet": 0.0,
+    "chi2.TSet": 0.0,
+    "chi3.TSet": 0.0,
+    "mov_chp1.y": 0.0,
+    "mov_chp2.y": 0.0,
+    "mov_chp3.y": 0.0,
+    "pidRoom.u_s": 0.0
+  },
+  "input_change_off900_count": 0,
+  "within_hold_input_changes": 0,
+  "valley_charge_near500_fraction": 0.0,
+  "peak_discharge650to700_fraction": 0.0,
+  "peak_chiller_power_kw": [
+    43.712729006252424,
+    252.30717873666953
+  ],
+  "peak_chiller20to50_fraction": 0.02346938775510204,
+  "price_power_correlation": -0.36391388044665135,
+  "valley_mean_power_kw": 337.91509509477675,
+  "peak_mean_power_kw": 316.66877035274604,
+  "days": [
+    {
+      "day": 1,
+      "soc_min": 0.0501607142854795,
+      "soc_max": 0.9499999999999508,
+      "depth_percent": 89.98392857144712,
+      "charged_kwh": 2497.36842106079,
+      "discharged_kwh": 3021.6603214253073,
+      "temp_max_c": 26.363537525714207,
+      "peak_system_max_kw": 350.192885424324,
+      "night_min_c": 20.93051274837819
+    },
+    {
+      "day": 2,
+      "soc_min": 0.0501607142853072,
+      "soc_max": 0.9499999999997704,
+      "depth_percent": 89.98392857144631,
+      "charged_kwh": 3457.277255635526,
+      "discharged_kwh": 3021.6603214236247,
+      "temp_max_c": 26.36342679727221,
+      "peak_system_max_kw": 356.1185821401773,
+      "night_min_c": 21.552212564441106
+    },
+    {
+      "day": 3,
+      "soc_min": 0.0501607142853072,
+      "soc_max": 0.949999999999998,
+      "depth_percent": 89.98392857146908,
+      "charged_kwh": 3457.2772556373748,
+      "discharged_kwh": 3021.6603214290126,
+      "temp_max_c": 26.363416124863647,
+      "peak_system_max_kw": 348.7621790464244,
+      "night_min_c": 21.551687533974473
+    },
+    {
+      "day": 4,
+      "soc_min": 0.0501607142854585,
+      "soc_max": 0.949999999998825,
+      "depth_percent": 89.98392857133665,
+      "charged_kwh": 3457.277255634637,
+      "discharged_kwh": 3021.6603214291263,
+      "temp_max_c": 26.363077866061303,
+      "peak_system_max_kw": 353.8108932963145,
+      "night_min_c": 21.552355156420106
+    },
+    {
+      "day": 5,
+      "soc_min": 0.0501607142854585,
+      "soc_max": 0.9499999999999272,
+      "depth_percent": 89.98392857144687,
+      "charged_kwh": 3457.277255645773,
+      "discharged_kwh": 3021.660321430144,
+      "temp_max_c": 26.363190135988816,
+      "peak_system_max_kw": 355.7665845173079,
+      "night_min_c": 21.552544939642246
+    },
+    {
+      "day": 6,
+      "soc_min": 0.0501607142852425,
+      "soc_max": 0.9500000000001348,
+      "depth_percent": 89.98392857148923,
+      "charged_kwh": 3457.2772556387763,
+      "discharged_kwh": 3021.660321430452,
+      "temp_max_c": 26.363181962989245,
+      "peak_system_max_kw": 354.2552613969258,
+      "night_min_c": 21.55253967974619
+    },
+    {
+      "day": 7,
+      "soc_min": 0.0501607142852425,
+      "soc_max": 0.9500000000000376,
+      "depth_percent": 89.98392857147951,
+      "charged_kwh": 3457.2772556446057,
+      "discharged_kwh": 3021.6603214248344,
+      "temp_max_c": 26.363178732462757,
+      "peak_system_max_kw": 353.94188319545106,
+      "night_min_c": 21.55203493086634
+    }
+  ]
+}

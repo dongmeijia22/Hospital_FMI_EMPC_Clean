@@ -1,0 +1,29 @@
+{
+  "source": "ERA5 reanalysis via Open-Meteo, explicit models=era5",
+  "station_observations": false,
+  "reference_station": "584570",
+  "requested_coordinates": [
+    30.23,
+    120.17
+  ],
+  "source_grid": [
+    30.25,
+    120.25
+  ],
+  "elevation_m": 18.0,
+  "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.23&longitude=120.17&start_date=2016-01-01&end_date=2017-01-01&hourly=temperature_2m%2Cdew_point_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Cshortwave_radiation%2Cwind_speed_10m%2Cwind_direction_10m%2Ccloud_cover%2Cprecipitation&timezone=Asia%2FShanghai&models=era5&wind_speed_unit=ms",
+  "attribution": "Contains modified Copernicus Climate Change Service information (2016); Open-Meteo historical API.",
+  "docs": "https://open-meteo.com/en/docs/historical-weather-api",
+  "raw_sha256": "9e31475408ff0f584e8ae72b48529d039a4411fc0639f1083888caeb2f119962",
+  "raw_file": "F:\\MWORKSstudy\\WeatherRoom\\CHN_ZJ_Hangzhou.584570_2016_era5_raw.json",
+  "derived_fields": [
+    "wet bulb from dry bulb/RH/pressure",
+    "IR: Clark-Allen"
+  ],
+  "approximated_fields": [
+    "opaque sky cover = total sky cover"
+  ],
+  "missing_ancillary": "extraterrestrial radiation, illuminance, visibility, ceiling, weather codes, precipitable water, aerosol, snow, albedo: EPW sentinels",
+  "time": "local standard UTC+8; EPW uses end-of-hour; radiation preceding-hour means retained",
+  "epw_rows": 8784
+}

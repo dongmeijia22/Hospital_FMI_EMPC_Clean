@@ -1,0 +1,9 @@
+{
+  "complete_672": true,
+  "completed_steps": 672,
+  "expected_steps": 672,
+  "requested_steps": 672,
+  "wall_seconds": 10958.890012599993,
+  "thermal_supervised_steps": 63,
+  "sampling": "900s endpoints only; within-step peaks cannot be certified"
+}

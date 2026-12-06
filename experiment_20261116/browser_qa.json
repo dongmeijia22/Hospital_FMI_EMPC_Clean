@@ -1,0 +1,42 @@
+{
+  "chartCount": 4,
+  "chartLibrary": "function",
+  "ready": true,
+  "hasExternalScripts": false,
+  "textComplete": true,
+  "charts": 4,
+  "exceptionCount": 0,
+  "dataLengths": [
+    [
+      672,
+      672,
+      672
+    ],
+    [
+      672,
+      672,
+      672
+    ],
+    [
+      672,
+      672,
+      672,
+      672,
+      672,
+      672
+    ],
+    [
+      672,
+      672,
+      672
+    ]
+  ],
+  "sixPumpSeries": true,
+  "baselineOverlay": true,
+  "allChartPointsFinite": true,
+  "report_sha256": "b7c624c080934af81670f012a645c25b37090331b53bfeff2da20262e41db6b8",
+  "rangeControl": true,
+  "themeControl": true,
+  "mobileNoOverflow": true,
+  "exceptions": []
+}
